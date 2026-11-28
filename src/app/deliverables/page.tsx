@@ -20,7 +20,7 @@ const deliverablesData = [
         title: "Brand Strategy & Positioning Document",
         desc: "Comprehensive strategic document defining brand vision, mission, values, positioning, target audience, competitive advantage, and long-term growth direction.",
         specs: ["Brand Vision & Mission", "Market Positioning", "Growth Direction"],
-        image: "/800 X 533 brand strategy and positioning document-01.jpg.jpeg",
+        image: "/brand-asset- stategy- 800X533.jpg.jpeg",
         icon: Palette,
     },
     {
@@ -29,7 +29,7 @@ const deliverablesData = [
         title: "Brand Identity Design System",
         desc: "A unified visual framework with logos, colors, typography, and design elements ensuring consistent brand recognition across every touchpoint.",
         specs: ["Logo & Brand Elements", "Visual Language", "Identity Framework"],
-        image: "/800 X 533 brand identity design system-02.jpg.jpeg",
+        image: "/IDENTITY-asset-800X533.jpg.jpeg",
         icon: Palette,
     },
     {
@@ -38,7 +38,7 @@ const deliverablesData = [
         title: "Logo Design & Brand Mark Development",
         desc: "Distinctive logos and brand marks that represent business identity, enhance recognition, communicate values, and establish a memorable market presence.",
         specs: ["Primary Logo", "Logo Variations", "Usage Concepts", "Brand Symbols"],
-        image: "/800 X 533 logo brandd mark-03.jpg.jpeg",
+        image: "/BRANDLOGO-asset-800X533.jpg.jpeg",
         icon: Palette,
     },
     {
@@ -47,7 +47,7 @@ const deliverablesData = [
         title: "Brand Guidelines / Style Guide",
         desc: "Defines visual standards, logo usage, colors, typography, and communication rules to maintain consistent brand identity across all platforms.",
         specs: ["Logo Usage Rules", "Color Standards", "Typography", "Imagery & Communication Style"],
-        image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=800&auto=format&fit=crop",
+        image: "/Brand-asset-Guidelines 800X533.jpg.jpeg",
         icon: Palette,
     },
     {
@@ -56,7 +56,7 @@ const deliverablesData = [
         title: "Visual Identity & Creative Assets",
         desc: "Impactful visual identity assets including colors, typography, icons, graphics, and design elements that strengthen brand consistency and recognition.",
         specs: ["Brand Colors", "Fonts & Icons", "Patterns", "Supporting Graphic Elements"],
-        image: "https://images.unsplash.com/photo-1541462608143-67571c6738dd?q=80&w=800&auto=format&fit=crop",
+        image: "/ASSET (BRAND )800X533.jpg.jpeg",
         icon: Palette,
     },
     {
@@ -65,7 +65,7 @@ const deliverablesData = [
         title: "Corporate Branding Materials",
         desc: "Professional corporate branding materials including stationery, presentations, templates, and business assets that enhance credibility and brand consistency.",
         specs: ["Business Cards", "Letterheads & Envelopes", "Presentations", "Corporate Templates"],
-        image: "https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?q=80&w=800&auto=format&fit=crop",
+        image: "/Corporate-assets-800X533.jpg.jpeg",
         icon: Palette,
     },
     {

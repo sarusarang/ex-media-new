@@ -37,7 +37,7 @@ export const servicesData: Record<string, CategoryData> = {
                 chooseUs: ["Brand Identity & Market Positioning", "Target Audience & Customer Insights", "Competitive Brand Analysis", "Brand Value Proposition Development"],
                 deliverables: ["Comprehensive Brand Strategy Document", "Unique Positioning Statement", "Brand Messaging Framework", "Brand Growth & Implementation Roadmap"],
                 image: "/800 X 608 branding and positioning.jpg.jpeg",
-                speImg:"/1200 X 797 branding.jpg.jpeg"
+                speImg: "/BRAND STRATEGY 1200X797.jpg.jpeg"
             },
             {
                 name: "Visual Identity & Creative Design",
@@ -82,42 +82,42 @@ export const servicesData: Record<string, CategoryData> = {
                 title: "Discovery & Research",
                 desc: "Discovery and Research is the critical foundation where Exmedia uncovers a brand’s core DNA. Through deep-dive audits, competitor benchmarking, and audience profiling, we transform raw data into actionable insights, ensuring every creative decision is strategically aligned with your business goals.",
                 details: "Client Onboarding | Market & Competitor Analysis | Audience Profiling",
-                image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1000&auto=format&fit=crop"
+                image: "/discovery 1000x667.jpg.jpeg"
             },
             {
                 step: "02",
                 title: "Brand Strategy",
                 desc: "Brand Strategy is the architectural blueprint that defines your market position and purpose. At Exmedia, we translate insights into a clear roadmap, establishing your brand’s unique voice, core values, and competitive edge. This strategic \"DNA\" ensures every marketing effort resonates deeply with your audience and drives long-term growth.",
                 details: "Positioning Statement | Core Values & Mission | Brand Personality",
-                image: "https://images.unsplash.com/photo-1553877522-43269d4ea984?q=80&w=1000&auto=format&fit=crop"
+                image: "/brand-asset- stategy- 800X533.jpg.jpeg"
             },
             {
                 step: "03",
                 title: "Visual Identity Design",
                 desc: "Exmedia’s Visual Identity Design transforms abstract strategy into a striking aesthetic reality. We engineer iconic logos, intentional color palettes, and cohesive typography that capture your brand’s essence. This \"visual language\" ensures an unforgettable first impression and a consistent, professional presence across all physical and digital touchpoints.",
                 details: "Logo Engineering | Color Psychology | Typography & Imagery | Brand Guidelines",
-                image: "https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=1200&auto=format&fit=crop"
+                image: "/visual 1000x667.jpg.jpeg"
             },
             {
                 step: "04",
                 title: "Content & Creative Development",
                 desc: "Exmedia’s Content & Creative Development breathes life into your brand through compelling storytelling and high-impact design. From persuasive copywriting to stunning multimedia production, we craft tailor-made assets that engage your audience emotionally. Our focus is on creating consistent, \"scroll-stopping\" content that effectively communicates your message across all channels.",
                 details: "Messaging & Copywriting | Multimedia Production",
-                image: "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?q=80&w=1000&auto=format&fit=crop"
+                image: "/content and creative 1000x667.jpg.jpeg"
             },
             {
                 step: "05",
                 title: "Advertisement & Implementation",
                 desc: "Exmedia’s Proposed Advertisement & Implementation delivers strategic, result-driven campaigns designed to build strong brand visibility and market impact. From research and creative development to multi-channel execution and performance monitoring, Exmedia ensures seamless implementation across digital and traditional platforms, maximizing reach, engagement, and measurable business growth nationally and internationally.",
                 details: "Media Planning | Digital Marketing | Physical Branding",
-                image: "https://images.unsplash.com/photo-1542744094-3a31f272c490?q=80&w=1000&auto=format&fit=crop"
+                image: "/advertisement-process1000x667.jpg.jpeg"
             },
             {
                 step: "06",
                 title: "Monitoring & Evolution",
                 desc: "exmedia’s Brand Monitoring & Evolution ensures your identity remains relevant in a shifting market. We track performance through data analytics and audience feedback, identifying opportunities for growth. By refining strategies and updating visuals, we transform your brand from a static image into a living, breathing entity that scales with success.",
                 details: "Performance Tracking | Feedback Loops | Brand Refreshing",
-                image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000&auto=format&fit=crop"
+                image: "/monitoring-process-1000x667.jpg.jpeg"
             }
         ]
     },
