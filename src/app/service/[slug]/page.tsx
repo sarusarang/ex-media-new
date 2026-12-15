@@ -53,6 +53,12 @@ const heroComponents: Record<string, React.ReactNode> = {
     )
 };
 
+export function generateStaticParams() {
+    const categorySlugs = Object.keys(servicesData).map((slug) => ({ slug }));
+    const subSlugs = Object.keys(subToParentMap).map((slug) => ({ slug }));
+    return [...categorySlugs, ...subSlugs];
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
     const resolvedParams = await params;
     const slug = resolvedParams.slug;
