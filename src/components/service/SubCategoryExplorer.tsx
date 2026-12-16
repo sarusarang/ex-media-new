@@ -221,7 +221,7 @@ export default function SubCategoryExplorer({ category }: SubCategoryExplorerPro
                             >
                                 {/* split top hero: compact & uncropped */}
                                 <div className="flex flex-col md:flex-row items-center gap-5 sm:gap-6 lg:gap-8 p-4 sm:p-6 lg:p-7">
-                                    <div className={`relative w-full md:w-[54%] shrink-0 rounded-xl overflow-hidden bg-[#0a0a0a] border border-white/[0.06] ${activeSub.speImg ? "aspect-[1200/797]" : "aspect-[800/608]"}`}>
+                                    <div className={`relative w-full md:w-[54%] shrink-0 rounded-xl overflow-hidden bg-[#0a0a0a] border border-white/[0.06] ${activeSub.speImg ? (activeSub.speAspect === "video" ? "aspect-video" : "aspect-[1200/797]") : "aspect-[800/608]"}`}>
                                         <img
                                             src={activeSub.speImg || activeSub.image}
                                             alt={activeSub.name}

@@ -5,7 +5,8 @@ export interface SubCategoryData {
     chooseUs: string[];
     deliverables: string[];
     image: string;
-    speImg?:string
+    speImg?: string;
+    speAspect?: "video";
 }
 
 export interface ProcessStep {
@@ -72,7 +73,7 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "Builds trusted brand reputations through strategic public relations, media engagement, crisis communication, and reputation management, strengthening credibility, fostering stakeholder confidence, and ensuring long-term brand value.",
                 chooseUs: ["Media Relations & Press Communication", "Corporate Reputation Management", "Crisis Communication Planning", "Stakeholder & Community Engagement"],
                 deliverables: ["Public Relations Strategy", "Press Releases & Media Kits", "Crisis Communication Framework", "Reputation Monitoring & Performance Reports"],
-                image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1000&auto=format&fit=crop",
+                image: "/services/branding/cards/800-608.jpg.jpeg",
                 speImg: "/services/branding/specialisations/1200 X 797 public relation & reputation management.jpg.jpeg"
             }
         ],
@@ -164,7 +165,9 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "Produces engaging motion graphics and professional video content that communicate brand stories, captivate audiences, enhance digital engagement, and deliver impactful visual experiences across every marketing platform.",
                 chooseUs: ["Motion Graphics & Animation", "Corporate & Promotional Videos", "Social Media Video Content", "2D/3D Visual Storytelling"],
                 deliverables: ["Motion Graphics & Animated Videos", "Corporate & Brand Promotional Films", "Social Media Video Creatives", "Product Explainer & Commercial Videos"],
-                image: "/services/experience/cards/800-608-MOTION GRAPHICS VEDIO DSGN.jpg.jpeg"
+                image: "/services/experience/cards/800-608-MOTION GRAPHICS VEDIO DSGN.jpg.jpeg",
+                speImg: "/services/experience/specialisations/1920-1080 NEW- MOTION GRAPHICS VIDEO DSGN.jpg.jpeg",
+                speAspect: "video"
             },
             {
                 name: "Publication & Editorial Design",
@@ -172,7 +175,9 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "Delivers professional publication and editorial designs that communicate information clearly, strengthen brand credibility, enhance readability, and create visually engaging print and digital publishing experiences.",
                 chooseUs: ["Magazine & Book Design", "Brochure & Catalogue Layout", "Annual Report & Corporate Publications", "Digital Publications & eBooks"],
                 deliverables: ["Magazine & Book Layout Design", "Brochures, Catalogues & Company Profiles", "Annual Reports & Corporate Publications", "Interactive PDF & eBook Designs"],
-                image: "/services/experience/cards/800-608-PUBLICATION EDITORIAL DSGN.jpg.jpeg"
+                image: "/services/experience/cards/800-608-PUBLICATION EDITORIAL DSGN.jpg.jpeg",
+                speImg: "/services/experience/specialisations/1920-1080 NEW- PUBLICATION EDITORIAL DSGN.jpg.jpeg",
+                speAspect: "video"
             }
         ],
         process: [
