@@ -98,7 +98,7 @@ export default function Header() {
                             className="flex items-center"
                         >
                             <img
-                                src="/LOGO-trans.png"
+                                src="/brand/LOGO-trans.png"
                                 alt="Exmedia"
                                 loading="lazy"
                                 className="h-10 md:h-20 w-auto object-contain"

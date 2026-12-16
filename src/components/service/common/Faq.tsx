@@ -3,6 +3,7 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown } from "lucide-react";
 import { useState } from "react";
+import { TextReveal, VIEWPORT_CONFIG } from "@/components/common/MotionPrimitives";
 
 
 
@@ -42,30 +43,32 @@ export default function Faq({title}: {title: string}) {
 
 
 
-        <section className="bg-white text-black py-10 md:py-14 rounded-[3rem] md:rounded-[5rem] mx-2 md:mx-6 mb-12 md:mb-16 shadow-2xl relative overflow-hidden">
+        <section className="bg-white text-black py-10 sm:py-14 rounded-[2rem] sm:rounded-[3rem] md:rounded-[4rem] mx-2 sm:mx-4 md:mx-6 mb-10 md:mb-14 shadow-2xl relative overflow-hidden">
 
 
-            <div className="container mx-auto px-4 md:px-12 relative z-10">
+            <div className="container mx-auto px-4 sm:px-6 md:px-12 relative z-10">
 
 
-                <div className="max-w-7xl mx-auto text-center mb-16 md:mb-24">
+                <div className="max-w-4xl mx-auto text-center mb-10 sm:mb-14 md:mb-16">
 
                     <motion.div
-                        initial={{ opacity: 0, y: 30 }}
+                        initial={{ opacity: 0, y: 24 }}
                         whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true, margin: "-100px" }}
-                        transition={{ duration: 0.8, ease: "easeOut" }}
+                        viewport={VIEWPORT_CONFIG}
+                        transition={{ duration: 0.7, ease: "easeOut" }}
                     >
 
-                        <span className="text-[#D32F2F] font-bold tracking-widest uppercase text-sm mb-4 block">Clarity & Confidence</span>
+                        <span className="text-[#D32F2F] font-bold tracking-widest uppercase text-xs sm:text-sm mb-3 block">Clarity & Confidence</span>
 
-                        <h2 className="text-4xl md:text-5xl lg:text-7xl font-serif mb-6 leading-tight">
+                        <TextReveal as="h2" className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif mb-4 sm:mb-5 leading-tight">
                             Frequently Asked <span className="italic text-gray-500">Questions</span>
-                        </h2>
+                        </TextReveal>
 
-                        <p className="text-xl text-gray-600 leading-relaxed font-light">
-                            Everything you need to know about partnering with us for {title.toLowerCase()} execution.
-                        </p>
+                        <TextReveal delay={0.12}>
+                            <p className="text-base sm:text-lg md:text-xl text-gray-600 leading-relaxed font-light">
+                                Everything you need to know about partnering with us for {title.toLowerCase()} execution.
+                            </p>
+                        </TextReveal>
 
                     </motion.div>
 
@@ -73,7 +76,7 @@ export default function Faq({title}: {title: string}) {
 
 
 
-                <div className="max-w-5xl mx-auto space-y-4">
+                <div className="max-w-4xl mx-auto space-y-3 sm:space-y-4">
 
                     {faqs.map((faq, idx) => (
 
@@ -81,20 +84,20 @@ export default function Faq({title}: {title: string}) {
                             key={idx}
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true, margin: "-50px" }}
+                            viewport={VIEWPORT_CONFIG}
                             transition={{ duration: 0.5, delay: idx * 0.1 }}
                             className="group"
                         >
 
                             <button
                                 onClick={() => setActiveFaq(activeFaq === idx ? null : idx)}
-                                className={`w-full text-left px-6 py-6 md:px-10 md:py-8 bg-gray-50 hover:bg-gray-100 rounded-2xl flex items-center justify-between border transition-all duration-300 ${activeFaq === idx ? 'border-gray-300 shadow-md' : 'border-gray-100'}`}
+                                className={`w-full text-left px-4 py-4 sm:px-6 sm:py-5 md:px-8 md:py-6 bg-gray-50 hover:bg-gray-100 rounded-xl sm:rounded-2xl flex items-center justify-between gap-4 border transition-all duration-300 cursor-pointer ${activeFaq === idx ? 'border-gray-300 shadow-md' : 'border-gray-100'}`}
                             >
 
-                                <span className="text-lg md:text-2xl font-serif font-medium">{faq.q}</span>
+                                <span className="text-base sm:text-lg md:text-xl font-serif font-medium leading-snug">{faq.q}</span>
 
-                                <div className={`w-10 h-10 rounded-full flex items-center justify-center transition-transform duration-500 ${activeFaq === idx ? 'bg-black text-white rotate-180' : 'bg-white text-black border border-gray-200 group-hover:bg-[#D32F2F] group-hover:text-white group-hover:border-[#D32F2F]'}`}>
-                                    <ChevronDown className="w-5 h-5" />
+                                <div className={`w-9 h-9 sm:w-10 sm:h-10 shrink-0 rounded-full flex items-center justify-center transition-transform duration-500 ${activeFaq === idx ? 'bg-black text-white rotate-180' : 'bg-white text-black border border-gray-200 group-hover:bg-[#D32F2F] group-hover:text-white group-hover:border-[#D32F2F]'}`}>
+                                    <ChevronDown className="w-4 h-4 sm:w-5 sm:h-5" />
                                 </div>
 
                             </button>
@@ -112,7 +115,7 @@ export default function Faq({title}: {title: string}) {
                                         className="overflow-hidden"
                                     >
 
-                                        <div className="p-6 md:p-10 text-gray-600 font-light leading-relaxed text-lg md:text-xl border-x border-b border-gray-100 rounded-b-2xl -mt-6 pt-10 bg-white">
+                                        <div className="p-4 sm:p-6 md:p-8 text-gray-600 font-light leading-relaxed text-sm sm:text-base md:text-lg border-x border-b border-gray-100 rounded-b-xl sm:rounded-b-2xl -mt-3 pt-6 bg-white">
                                             {faq.a}
                                         </div>
 

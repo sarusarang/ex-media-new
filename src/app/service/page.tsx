@@ -8,6 +8,7 @@ import { BorderBeam } from "@/components/ui/border-beam";
 import ServiceCategories from "@/components/service/AllCategory";
 import OurImpact from "@/components/service/OurImpact";
 import EnquiryForm from "@/components/common/EnquiryForm";
+import { TextReveal, VIEWPORT_CONFIG } from "@/components/common/MotionPrimitives";
 
 
 
@@ -47,46 +48,36 @@ export default function ServiceOverviewPage() {
                 <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-purple-600/10 rounded-full blur-[128px] pointer-events-none mix-blend-screen"></div>
 
 
-                <div className="container mx-auto px-4 md:px-12 relative z-10 text-white">
+                <div className="container mx-auto px-4 sm:px-6 md:px-12 relative z-10 text-white">
 
 
                     {/* Section Header */}
-                    <div className="flex flex-col items-center text-center mb-10 md:mb-16">
+                    <div className="flex flex-col items-center text-center mb-10 sm:mb-14">
 
 
                         <motion.div
-                            initial={{ opacity: 0, scale: 0.8, y: 20 }}
+                            initial={{ opacity: 0, scale: 0.9, y: 16 }}
                             whileInView={{ opacity: 1, scale: 1, y: 0 }}
-                            viewport={{ once: true, margin: "-50px" }}
-                            transition={{ duration: 0.8, type: "spring", stiffness: 100 }}
-                            className="inline-flex items-center gap-2 mb-6 px-5 py-2.5 rounded-full backdrop-blur-xl bg-white/5 border border-white/10 shadow-[0_8px_32px_rgba(255,255,255,0.05)] relative overflow-hidden group/badge"
+                            viewport={VIEWPORT_CONFIG}
+                            transition={{ duration: 0.6 }}
+                            className="inline-flex items-center gap-2 mb-4 sm:mb-5 px-4 py-1.5 sm:px-5 sm:py-2 rounded-full backdrop-blur-xl bg-white/5 border border-white/10 shadow-[0_8px_32px_rgba(255,255,255,0.05)] relative overflow-hidden group/badge"
                         >
                             <div className="absolute inset-0 bg-linear-to-tr from-transparent via-white/20 to-transparent -translate-x-full group-hover/badge:translate-x-full transition-transform duration-1000"></div>
-                            <Sparkles className="w-4 h-4 text-[#D32F2F] relative z-10" />
-                            <span className="text-sm font-bold tracking-widest uppercase text-white relative z-10 drop-shadow-md">The Blueprint</span>
+                            <Sparkles className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#D32F2F] relative z-10" />
+                            <span className="text-xs sm:text-sm font-bold tracking-widest uppercase text-white relative z-10 drop-shadow-md">The Blueprint</span>
                         </motion.div>
 
 
-                        <motion.h2
-                            initial={{ opacity: 0, y: 40, filter: "blur(10px)" }}
-                            whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-                            viewport={{ once: true, margin: "-50px" }}
-                            transition={{ duration: 0.8, delay: 0.1 }}
-                            className="text-4xl md:text-5xl lg:text-6xl font-serif mb-6 leading-tight"
-                        >
+                        <TextReveal as="h2" delay={0.08} className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif mb-4 sm:mb-5 leading-tight">
                             Our <span className="text-transparent bg-clip-text bg-linear-to-r from-gray-400 to-gray-600 italic">Methodology</span>
-                        </motion.h2>
+                        </TextReveal>
 
 
-                        <motion.p
-                            initial={{ opacity: 0, y: 40, filter: "blur(10px)" }}
-                            whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-                            viewport={{ once: true, margin: "-50px" }}
-                            transition={{ duration: 0.8, delay: 0.2 }}
-                            className="text-lg md:text-xl text-gray-400 leading-relaxed max-w-3xl"
-                        >
-                            A proven, systematic framework designed to eliminate guesswork, mitigate risk, and guarantee exceptional, repeatable results.
-                        </motion.p>
+                        <TextReveal delay={0.16} className="max-w-2xl">
+                            <p className="text-sm sm:text-base md:text-lg text-gray-400 leading-relaxed">
+                                A proven, systematic framework designed to eliminate guesswork, mitigate risk, and guarantee exceptional, repeatable results.
+                            </p>
+                        </TextReveal>
 
 
                     </div>
@@ -94,7 +85,7 @@ export default function ServiceOverviewPage() {
 
 
                     {/* Interactive Grid */}
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 relative">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6 auto-rows-fr relative">
 
 
                         {/* Connecting Line (Desktop Only) */}
@@ -113,14 +104,14 @@ export default function ServiceOverviewPage() {
                                 key={idx}
                                 initial={{ opacity: 0, y: 60, scale: 0.9, filter: "blur(10px)" }}
                                 whileInView={{ opacity: 1, y: 0, scale: 1, filter: "blur(0px)" }}
-                                viewport={{ once: true, margin: "-50px" }}
+                                viewport={VIEWPORT_CONFIG}
                                 transition={{ duration: 0.7, delay: idx * 0.15, type: "spring", stiffness: 60, damping: 20 }}
                                 className="group relative z-10 h-full"
                             >
 
 
                                 {/* Card Container */}
-                                <div className="h-full relative rounded-[2rem] p-px overflow-hidden backdrop-blur-3xl bg-white/5 transition-colors duration-500 hover:bg-white/10">
+                                <div className="h-full relative rounded-2xl sm:rounded-3xl p-px overflow-hidden backdrop-blur-3xl bg-white/5 transition-colors duration-500 hover:bg-white/10">
 
 
                                     {/* Hover gradient border line (top highlight) */}
@@ -128,7 +119,7 @@ export default function ServiceOverviewPage() {
 
 
                                     {/* Inner content */}
-                                    <div className="h-full relative p-8 md:p-10 rounded-[31px] bg-[#0a0a0a]/90 flex flex-col items-start overflow-hidden border border-white/5 group-hover:border-transparent transition-colors duration-500">
+                                    <div className="h-full relative p-6 sm:p-7 rounded-[15px] sm:rounded-[23px] bg-[#0a0a0a]/90 flex flex-col items-start overflow-hidden border border-white/5 group-hover:border-transparent transition-colors duration-500">
 
 
                                         {/* Card background glow on hover */}
@@ -136,12 +127,12 @@ export default function ServiceOverviewPage() {
 
 
                                         {/* Top section: Icon & Number */}
-                                        <div className="w-full flex justify-between items-start mb-16 relative z-10">
-                                            <div className="w-16 h-16 rounded-2xl flex items-center justify-center bg-white/5 border border-white/10 group-hover:scale-110 group-hover:-rotate-6 transition-transform duration-500 ease-out shadow-lg overflow-hidden group/iconbox">
+                                        <div className="w-full flex justify-between items-start mb-8 sm:mb-10 relative z-10">
+                                            <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl sm:rounded-2xl flex items-center justify-center bg-white/5 border border-white/10 group-hover:scale-110 group-hover:-rotate-6 transition-transform duration-500 ease-out shadow-lg overflow-hidden group/iconbox">
                                                 <div className="absolute inset-0 bg-white/0 group-hover/iconbox:bg-white/10 transition-colors duration-300"></div>
-                                                <method.icon className={`w-7 h-7 text-gray-500 group-hover:${method.color} transition-colors duration-500`} />
+                                                <method.icon className={`w-6 h-6 text-gray-500 group-hover:${method.color} transition-colors duration-500`} />
                                             </div>
-                                            <div className="text-7xl font-serif text-white/5 font-bold group-hover:text-white/20 transition-all duration-500 group-hover:scale-105 tracking-tighter mix-blend-overlay">
+                                            <div className="text-5xl sm:text-6xl font-serif text-white/5 font-bold group-hover:text-white/20 transition-all duration-500 group-hover:scale-105 tracking-tighter mix-blend-overlay">
                                                 {method.step}
                                             </div>
                                         </div>
@@ -149,13 +140,13 @@ export default function ServiceOverviewPage() {
 
                                         {/* Bottom section: Text */}
                                         <div className="mt-auto relative z-10 w-full">
-                                            <div className="w-8 h-1 bg-white/10 rounded-full mb-6 group-hover:w-full transition-all duration-700 ease-out group-hover:bg-white/20"></div>
+                                            <div className="w-8 h-1 bg-white/10 rounded-full mb-4 group-hover:w-full transition-all duration-700 ease-out group-hover:bg-white/20"></div>
 
-                                            <h3 className="text-2xl font-bold mb-4 text-white group-hover:translate-x-2 transition-transform duration-500 ease-out flex items-center gap-3">
+                                            <h3 className="text-xl font-bold mb-2.5 text-white group-hover:translate-x-1 transition-transform duration-500 ease-out flex items-center gap-2.5">
                                                 {method.title}
-                                                {method.active && <span className="relative flex h-3 w-3"><span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#D32F2F] opacity-75"></span><span className="relative inline-flex rounded-full h-3 w-3 bg-[#D32F2F]"></span></span>}
+                                                {method.active && <span className="relative flex h-2.5 w-2.5"><span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#D32F2F] opacity-75"></span><span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#D32F2F]"></span></span>}
                                             </h3>
-                                            <p className="text-base text-gray-400 leading-relaxed group-hover:text-gray-300 transition-colors duration-500">
+                                            <p className="text-sm text-gray-400 leading-relaxed group-hover:text-gray-300 transition-colors duration-500">
                                                 {method.desc}
                                             </p>
                                         </div>

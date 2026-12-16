@@ -12,7 +12,7 @@ const siteUrl = "https://ex-media-new.vercel.app";
 
 
 // Social image (1200×630) px
-const socialImage = "https://ex-media-new.vercel.app/logo-white.jpeg";
+const socialImage = "https://ex-media-new.vercel.app/brand/logo-white.jpeg";
 
 
 

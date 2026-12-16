@@ -72,7 +72,7 @@ export const metadata: Metadata = {
     siteName: "Ex Media",
     images: [
       {
-        url: "https://ex-media-new.vercel.app/logo-white.jpeg",
+        url: "https://ex-media-new.vercel.app/brand/logo-white.jpeg",
         width: 1200,
         height: 630,
         alt: "Ex Media Premium Media",
@@ -87,13 +87,13 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Ex Media — Premium Media",
     description: "Ex Media delivers premium content, expert service, and a passionate community since 2026.",
-    images: ["https://ex-media-new.vercel.app/logo-white.jpeg"],
+    images: ["https://ex-media-new.vercel.app/brand/logo-white.jpeg"],
   },
 
 
   icons: {
-    icon: "/LOGO-trans.png",
-    apple: "/LOGO-trans.png",
+    icon: "/brand/LOGO-trans.png",
+    apple: "/brand/LOGO-trans.png",
   },
 
 

@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import dynamic from "next/dynamic";
+import { TextReveal, VIEWPORT_CONFIG } from "@/components/common/MotionPrimitives";
 
 // Plasma loaded client-side only (WebGL)
 const Plasma = dynamic(() => import("@/components/Plasma"), { ssr: false });
@@ -68,14 +69,14 @@ const faqs = [
 /* ─────────────────── Helpers ─────────────────── */
 function FadeUp({ children, delay = 0, className = "" }: { children: React.ReactNode; delay?: number; className?: string }) {
     const ref = useRef(null);
-    const inView = useInView(ref, { once: true, margin: "-60px" });
+    const inView = useInView(ref, VIEWPORT_CONFIG);
     return (
         <motion.div
             ref={ref}
             className={className}
-            initial={{ opacity: 0, y: 32 }}
+            initial={{ opacity: 0, y: 24 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.65, ease: "easeOut", delay }}
+            transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1], delay }}
         >
             {children}
         </motion.div>
@@ -202,13 +203,13 @@ export default function ContactPage() {
             <section className="relative py-12 md:py-16 px-5 sm:px-8">
                 <div className="max-w-6xl mx-auto">
 
-                    <FadeUp className="text-center mb-14">
+                    <FadeUp className="text-center mb-10 sm:mb-14">
                         <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-white/15 bg-white/5 text-[10px] font-mono font-bold tracking-[.2em] uppercase text-gray-400 mb-4">
                             <Sparkles className="w-3 h-3 text-[#D32F2F]" /> Reach Us
                         </span>
-                        <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif font-medium text-white mt-3 leading-tight">
+                        <TextReveal as="h2" className="text-3xl sm:text-4xl md:text-5xl font-serif font-medium text-white mt-2 leading-tight">
                             Multiple Ways to <em className="text-gray-500 not-italic italic">Connect</em>
-                        </h2>
+                        </TextReveal>
                     </FadeUp>
 
                     <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
@@ -262,20 +263,20 @@ export default function ContactPage() {
 
                 <div className="max-w-6xl mx-auto relative z-10">
 
-                    <FadeUp className="mb-14">
+                    <FadeUp className="mb-10 sm:mb-14">
                         <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-white/15 bg-white/5 text-[10px] font-mono font-bold tracking-[.2em] uppercase text-gray-400 mb-4">
                             <Send className="w-3 h-3 text-[#D32F2F]" /> Send a Message
                         </span>
-                        <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif font-medium text-white mt-3 leading-tight max-w-xl">
+                        <TextReveal as="h2" className="text-3xl sm:text-4xl md:text-5xl font-serif font-medium text-white mt-2 leading-tight max-w-xl">
                             Tell Us About <em className="text-gray-500 not-italic italic">Your Project</em>
-                        </h2>
+                        </TextReveal>
                     </FadeUp>
 
-                    <div className="grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-16">
+                    <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-14">
 
                         {/* ── FORM (3 cols) ── */}
                         <FadeUp className="lg:col-span-3" delay={0.1}>
-                            <div className="bg-[#0d0d0d] border border-white/5 rounded-[2.5rem] p-8 md:p-12 shadow-[0_0_50px_rgba(0,0,0,0.5)] relative overflow-hidden">
+                            <div className="bg-[#0d0d0d] border border-white/5 rounded-2xl sm:rounded-[2.5rem] p-5 sm:p-8 md:p-12 shadow-[0_0_50px_rgba(0,0,0,0.5)] relative overflow-hidden">
 
                                 {/* Form Header Glow */}
                                 <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[80%] h-px bg-linear-to-r from-transparent via-[#D32F2F]/50 to-transparent" />
@@ -513,13 +514,13 @@ export default function ContactPage() {
             <section className="relative py-12 md:py-16 px-5 sm:px-8">
                 <div className="max-w-5xl mx-auto">
 
-                    <FadeUp className="text-center mb-14">
+                    <FadeUp className="text-center mb-10 sm:mb-14">
                         <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-white/15 bg-white/5 text-[10px] font-mono font-bold tracking-[.2em] uppercase text-gray-400 mb-4">
                             <Sparkles className="w-3 h-3 text-[#D32F2F]" /> FAQs
                         </span>
-                        <h2 className="text-3xl sm:text-5xl font-serif font-medium text-white mt-3 leading-tight">
+                        <TextReveal as="h2" className="text-3xl sm:text-5xl font-serif font-medium text-white mt-2 leading-tight">
                             Common <em className="text-gray-500 not-italic italic">Questions</em>
-                        </h2>
+                        </TextReveal>
                     </FadeUp>
 
                     <div className="space-y-4">
@@ -568,12 +569,14 @@ export default function ContactPage() {
             <section className="relative py-14 px-5 sm:px-8 bg-[#080808] border-t border-white/[0.05]">
                 <div className="max-w-4xl mx-auto text-center">
                     <FadeUp>
-                        <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif font-medium text-white leading-tight mb-6">
+                        <TextReveal as="h2" className="text-3xl sm:text-4xl md:text-5xl font-serif font-medium text-white leading-tight mb-5">
                             Ready to Start Your <em className="text-gray-400 not-italic italic">Next Project?</em>
-                        </h2>
-                        <p className="text-gray-400 text-base sm:text-lg max-w-xl mx-auto leading-relaxed mb-10">
-                            From bold brand identities to high-impact campaigns — exmedia has been crafting standout creative work since 2006.
-                        </p>
+                        </TextReveal>
+                        <TextReveal delay={0.12} className="max-w-xl mx-auto mb-8 sm:mb-10">
+                            <p className="text-gray-400 text-sm sm:text-base md:text-lg leading-relaxed">
+                                From bold brand identities to high-impact campaigns — exmedia has been crafting standout creative work since 2006.
+                            </p>
+                        </TextReveal>
                         <div className="flex flex-wrap gap-4 justify-center">
                             <Link
                                 href="/service"

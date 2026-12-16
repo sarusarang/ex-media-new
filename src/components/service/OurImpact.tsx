@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import { motion, useInView, useMotionValue, useSpring } from "framer-motion";
 import { TrendingUp, Users, Globe, Award } from "lucide-react";
+import { TextReveal, VIEWPORT_CONFIG } from "@/components/common/MotionPrimitives";
 
 
 
@@ -93,13 +94,13 @@ export default function OurImpact() {
     return (
 
 
-        <section className="py-10 md:py-16 bg-white text-black relative overflow-hidden border-t-2 border-gray-200 border-dashed">
+        <section className="py-12 sm:py-16 bg-white text-black relative overflow-hidden border-t-2 border-gray-200 border-dashed">
 
-            <div className="container mx-auto px-4 md:px-12 relative z-10">
+            <div className="container mx-auto px-4 sm:px-6 md:px-12 relative z-10">
 
 
                 {/* Section Header */}
-                <div className="flex flex-col items-center text-center mb-12 md:mb-16">
+                <div className="flex flex-col items-center text-center mb-10 sm:mb-14">
 
 
                     <motion.div
@@ -107,34 +108,24 @@ export default function OurImpact() {
                         whileInView={{ opacity: 1, scale: 1, y: 0 }}
                         viewport={{ once: true, margin: "-50px" }}
                         transition={{ duration: 0.6 }}
-                        className="inline-flex items-center gap-2 mb-2 px-5 py-2.5 rounded-full backdrop-blur-xl bg-black/5 border border-black/10 shadow-sm"
+                        className="inline-flex items-center gap-2 mb-4 px-4 py-1.5 sm:px-5 sm:py-2 rounded-full backdrop-blur-xl bg-black/5 border border-black/10 shadow-sm"
                     >
-                        <TrendingUp className="w-4 h-4 text-[#D32F2F]" />
-                        <span className="text-sm font-bold tracking-widest uppercase text-black">The Results</span>
+                        <TrendingUp className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#D32F2F]" />
+                        <span className="text-xs sm:text-sm font-bold tracking-widest uppercase text-black">The Results</span>
 
                     </motion.div>
 
 
-                    <motion.h2
-                        initial={{ opacity: 0, y: 30, filter: "blur(10px)" }}
-                        whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-                        viewport={{ once: true, margin: "-50px" }}
-                        transition={{ duration: 0.8, delay: 0.1 }}
-                        className="text-5xl md:text-6xl lg:text-7xl font-serif leading-tight mb-4"
-                    >
+                    <TextReveal as="h2" delay={0.08} className="text-3xl sm:text-5xl lg:text-6xl font-serif leading-tight mb-3 sm:mb-4">
                         Our <span className="text-gray-900 italic">Impact</span>
-                    </motion.h2>
+                    </TextReveal>
 
 
-                    <motion.p
-                        initial={{ opacity: 0, y: 30 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true, margin: "-50px" }}
-                        transition={{ duration: 0.8, delay: 0.2 }}
-                        className="text-lg md:text-xl text-gray-500 max-w-2xl mx-auto"
-                    >
-                        We measure our success by the absolute scale of our partners' growth. These are the numbers that define our legacy.
-                    </motion.p>
+                    <TextReveal delay={0.16} className="max-w-2xl mx-auto">
+                        <p className="text-sm sm:text-base md:text-lg text-gray-500">
+                            We measure our success by the absolute scale of our partners&apos; growth. These are the numbers that define our legacy.
+                        </p>
+                    </TextReveal>
 
 
                 </div>
@@ -142,7 +133,7 @@ export default function OurImpact() {
 
 
                 {/* Stats Grid */}
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 relative">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6 auto-rows-fr relative">
 
 
                     {stats.map((stat, idx) => (
@@ -151,28 +142,28 @@ export default function OurImpact() {
                             key={idx}
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true, margin: "-50px" }}
+                            viewport={VIEWPORT_CONFIG}
                             transition={{ duration: 0.6, delay: idx * 0.1, type: "spring", stiffness: 60 }}
-                            className="group flex flex-col items-start p-8 md:p-10 bg-gray-50 rounded-3xl transition-all duration-500 hover:bg-white border border-gray-200 hover:border-gray-200 hover:shadow-xl hover:-translate-y-1"
+                            className="h-full group flex flex-col items-start p-6 sm:p-7 bg-gray-50 rounded-2xl sm:rounded-3xl transition-all duration-500 hover:bg-white border border-gray-200 hover:shadow-xl hover:-translate-y-1"
                         >
 
                             {/* Icon Container */}
-                            <div className="mb-10 w-14 h-14 rounded-full flex items-center justify-center bg-white border border-gray-100 group-hover:scale-110 group-hover:shadow-md transition-all duration-500">
-                                <stat.icon className={`w-6 h-6 text-gray-400 group-hover:${stat.color} transition-colors duration-500`} />
+                            <div className="mb-6 sm:mb-8 w-12 h-12 rounded-full flex items-center justify-center bg-white border border-gray-100 group-hover:scale-110 group-hover:shadow-md transition-all duration-500">
+                                <stat.icon className={`w-5 h-5 text-gray-400 group-hover:${stat.color} transition-colors duration-500`} />
                             </div>
 
                             {/* Value text string (CountUp Animation) */}
-                            <div className="text-5xl md:text-6xl font-serif font-bold text-gray-900 mb-4 tracking-tight">
+                            <div className="text-4xl sm:text-5xl font-serif font-bold text-gray-900 mb-3 tracking-tight">
                                 <CountUp value={stat.value} prefix={stat.prefix} suffix={stat.suffix} />
                             </div>
 
                             {/* Label */}
-                            <h3 className="text-lg font-bold text-gray-800 mb-2">
+                            <h3 className="text-base sm:text-lg font-bold text-gray-800 mb-2">
                                 {stat.label}
                             </h3>
 
                             {/* Description */}
-                            <p className="text-gray-500 leading-relaxed">
+                            <p className="text-sm text-gray-500 leading-relaxed mt-auto">
                                 {stat.desc}
                             </p>
 

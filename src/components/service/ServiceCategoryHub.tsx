@@ -1,6 +1,5 @@
 "use client";
 
-import GlobalReach from "./branding/GlobalReach";
 import EcoSystem from "./design/EcoSystem";
 import OurPartners from "./digtalmarket/OurPartners";
 import WeOffer from "./common/WeOffer";
@@ -10,10 +9,11 @@ import Faq from "./common/Faq";
 import RelatedService from "./common/RelatedService";
 import EnquiryForm from "../common/EnquiryForm";
 import SubCategoryExplorer from "./SubCategoryExplorer";
+import { CategoryData } from "@/lib/servicesData";
 
-export default function ServiceCategoryHub({ category }: { category: any }) {
+export default function ServiceCategoryHub({ category }: { category: CategoryData & { heroComponent?: React.ReactNode } }) {
     return (
-        <main className="min-h-screen bg-[#050505] text-white">
+        <main className="min-h-screen bg-[#050505] text-white overflow-x-clip">
 
             {/* Stunning Premium Hero */}
             <HeroBanner title={category.title} desc={category.desc} heroComponent={category.heroComponent} />
@@ -26,11 +26,6 @@ export default function ServiceCategoryHub({ category }: { category: any }) {
 
             {/* 2. Our Process Section */}
             <Process category={category} />
-
-            {/* Conditional 'Global Reach' Section ONLY for Branding */}
-            {category.slug === 'branding' && (
-                <GlobalReach />
-            )}
 
             {/* Conditional 'Design Ecosystem' Section ONLY for Experience Design */}
             {category.slug === 'experience-design' && (

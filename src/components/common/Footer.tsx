@@ -14,6 +14,7 @@ import {
     FaPinterestP,
 } from "react-icons/fa6";
 import { RiThreadsFill } from "react-icons/ri";
+import { VIEWPORT_CONFIG } from "./MotionPrimitives";
 
 
 
@@ -121,15 +122,15 @@ export default function Footer() {
             <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-gray-900/20 rounded-full blur-3xl translate-y-1/2 pointer-events-none" />
 
 
-            <div className="container mx-auto px-4 lg:px-12 pt-16 pb-4 relative z-10">
+            <div className="container mx-auto px-4 sm:px-6 lg:px-12 pt-12 sm:pt-16 pb-6 relative z-10">
 
 
                 <motion.div
                     variants={containerVariants}
                     initial="hidden"
                     whileInView="visible"
-                    viewport={{ once: true, margin: "-50px" }}
-                    className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-8 mb-20"
+                    viewport={VIEWPORT_CONFIG}
+                    className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 mb-12 sm:mb-16"
                 >
 
 
@@ -139,7 +140,7 @@ export default function Footer() {
 
                         <Link href="/" className="inline-block mb-2">
                             <img
-                                src="/LOGO-trans.png"
+                                src="/brand/LOGO-trans.png"
                                 alt="Exmedia Logo"
                                 loading="lazy"
                                 className="h-20 w-auto object-contain opacity-90 hover:opacity-100 transition-opacity"
@@ -206,7 +207,7 @@ export default function Footer() {
                     {/* Legal */}
                     <motion.div variants={itemVariants} className="lg:col-span-3">
 
-                        <h3 className="text-white font-bold tracking-widest uppercase mb-6 text-sm font-serif ml-5">Legal</h3>
+                        <h3 className="text-white font-bold tracking-widest uppercase mb-6 text-sm font-serif lg:ml-5">Legal</h3>
 
                         <ul className="space-y-4">
 

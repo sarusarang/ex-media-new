@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { CheckCircle2, ArrowRight, Sparkles, Package, LayoutList } from "lucide-react";
 import { CategoryData } from "@/lib/servicesData";
+import { TextReveal, VIEWPORT_CONFIG } from "@/components/common/MotionPrimitives";
 
 interface SubCategoryExplorerProps {
     category: CategoryData;
@@ -97,41 +98,35 @@ export default function SubCategoryExplorer({ category }: SubCategoryExplorerPro
                 style={{ backgroundImage: "linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px)", backgroundSize: "48px 48px" }}
             />
 
-            <div className="relative z-10 mx-auto max-w-[1380px] px-4 sm:px-8 lg:px-0 py-20 md:py-20">
+            <div className="relative z-10 container mx-auto px-4 sm:px-6 md:px-12 py-12 sm:py-16 md:py-20">
 
                 {/* ── section header ─────────────────────────────────── */}
-                <div className="text-center mb-14 md:mb-20">
+                <div className="text-center mb-10 sm:mb-14 md:mb-16">
                     <motion.span
                         initial={{ opacity: 0, y: 8 }} whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }} transition={{ duration: 0.5 }}
-                        className="inline-flex items-center gap-2 mb-5 px-4 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.08] text-[10px] font-mono font-bold tracking-[.2em] uppercase text-gray-400"
+                        viewport={VIEWPORT_CONFIG} transition={{ duration: 0.5 }}
+                        className="inline-flex items-center gap-2 mb-4 px-4 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.08] text-[10px] font-mono font-bold tracking-[.2em] uppercase text-gray-400"
                     >
                         <Sparkles className="w-3 h-3 text-[#D32F2F]" />
                         Detailed Capabilities
                     </motion.span>
 
-                    <motion.h2
-                        initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }} transition={{ duration: 0.65, delay: 0.05 }}
-                        className="text-[2.6rem] sm:text-5xl lg:text-6xl xl:text-[5rem] font-serif leading-[1.04] tracking-tight text-white mb-4"
-                    >
+                    <TextReveal as="h2" delay={0.05} className="text-3xl sm:text-5xl lg:text-6xl font-serif leading-[1.08] tracking-tight text-white mb-4">
                         Explore Our{" "}
                         <span className="italic text-gray-600">Specialisations</span>
-                    </motion.h2>
+                    </TextReveal>
 
-                    <motion.p
-                        initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }} transition={{ duration: 0.6, delay: 0.12 }}
-                        className="text-gray-500 text-sm sm:text-base max-w-lg mx-auto leading-relaxed"
-                    >
-                        Select a specialisation to explore our approach, strategic focus, and deliverables.
-                    </motion.p>
+                    <TextReveal delay={0.14} className="max-w-lg mx-auto">
+                        <p className="text-gray-500 text-sm sm:text-base leading-relaxed">
+                            Select a specialisation to explore our approach, strategic focus, and deliverables.
+                        </p>
+                    </TextReveal>
                 </div>
 
                 {/* ── mobile: sticky pill strip ──────────────────────── */}
-                <div className="lg:hidden sticky top-[60px] z-30 -mx-4 sm:-mx-8 mb-8">
-                    <div className="bg-[#060606]/95 backdrop-blur-xl border-b border-white/[0.05] px-4 sm:px-8 py-3">
-                        <div ref={mobileScrollRef} className="flex gap-2.5 overflow-x-auto scrollbar-none snap-x">
+                <div className="lg:hidden sticky top-20 z-30 -mx-4 sm:-mx-6 mb-6">
+                    <div className="bg-[#060606]/95 backdrop-blur-xl border-b border-white/[0.06] px-4 sm:px-6 py-2.5">
+                        <div ref={mobileScrollRef} className="flex gap-2 overflow-x-auto scrollbar-none snap-x pb-0.5">
                             {category.subServices.map((sub, idx) => {
                                 const active = sub.slug === activeTab;
                                 return (
@@ -155,10 +150,10 @@ export default function SubCategoryExplorer({ category }: SubCategoryExplorerPro
                 </div>
 
                 {/* ── main layout ────────────────────────────────────── */}
-                <div className="flex flex-col lg:flex-row gap-8 xl:gap-12 items-start">
+                <div className="flex flex-col lg:flex-row gap-6 xl:gap-8 items-start">
 
                     {/* ── SIDEBAR ──────────────────────────────────────── */}
-                    <aside className="hidden lg:block w-[280px] xl:w-[300px] shrink-0 sticky top-[100px] self-start bg-[#0f0f0f] border border-white/[0.07] rounded-2xl overflow-hidden">
+                    <aside className="hidden lg:block w-[260px] xl:w-[280px] shrink-0 sticky top-[100px] self-start bg-[#0f0f0f] border border-white/[0.07] rounded-2xl overflow-hidden">
                         <p className="text-[9px] font-mono tracking-[.22em] uppercase text-gray-600 mb-0 px-5 pt-5 pb-3 border-b border-white/[0.05]">
                             {category.title} — Specialisations
                         </p>
@@ -224,36 +219,45 @@ export default function SubCategoryExplorer({ category }: SubCategoryExplorerPro
                                 exit="exit"
                                 className="p-0"
                             >
-                                {/* image hero */}
-                                <div className="relative w-full aspect-auto overflow-hidden">
-                                    <img
-                                        src={activeSub.speImg || activeSub.image}
-                                        alt={activeSub.name}
-                                        loading="lazy"
-                                        className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
-                                    />
-                                    <div className="absolute inset-0 bg-gradient-to-r from-black/10 via-black/10 to-transparent" />
-                                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
+                                {/* split top hero: compact & uncropped */}
+                                <div className="flex flex-col md:flex-row items-center gap-5 sm:gap-6 lg:gap-8 p-4 sm:p-6 lg:p-7">
+                                    <div className={`relative w-full md:w-[54%] shrink-0 rounded-xl overflow-hidden bg-[#0a0a0a] border border-white/[0.06] ${activeSub.speImg ? "aspect-[1200/797]" : "aspect-[800/608]"}`}>
+                                        <img
+                                            src={activeSub.speImg || activeSub.image}
+                                            alt={activeSub.name}
+                                            loading="lazy"
+                                            className="w-full h-full object-cover transition-transform duration-700"
+                                        />
+                                    </div>
 
-                                    {/* overlay text */}
-                                    <div className="absolute bottom-5 left-6">
-                                        <span className="text-[9px] font-mono tracking-[.2em] uppercase text-[#D32F2F] block mb-1.5">
-                                            Specialisation Focus
-                                        </span>
-                                        <h3 className="text-xl sm:text-2xl md:text-3xl font-serif font-medium text-white leading-tight">
+                                    <motion.div
+                                        variants={childStagger}
+                                        initial="enter"
+                                        animate="center"
+                                        className="flex-1 min-w-0 space-y-3 sm:space-y-4"
+                                    >
+                                        <motion.div variants={child} className="flex items-center justify-between gap-3">
+                                            <span className="text-[10px] font-mono tracking-[.2em] uppercase text-[#D32F2F] font-semibold">
+                                                Specialisation Focus
+                                            </span>
+                                            <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/10">
+                                                <span className="font-serif italic text-[#D32F2F] text-xs leading-none">
+                                                    {String(activeIndex + 1).padStart(2, "0")}
+                                                </span>
+                                                <span className="text-[9px] font-mono uppercase tracking-widest text-gray-400">
+                                                    of {category.subServices.length}
+                                                </span>
+                                            </div>
+                                        </motion.div>
+
+                                        <motion.h3 variants={child} className="text-xl sm:text-2xl lg:text-3xl font-serif font-medium text-white leading-tight">
                                             {activeSub.name}
-                                        </h3>
-                                    </div>
+                                        </motion.h3>
 
-                                    {/* index badge top-right */}
-                                    <div className="absolute top-4 right-4 flex items-center gap-2 px-3 py-1.5 rounded-lg bg-black/50 backdrop-blur-md border border-white/10">
-                                        <span className="font-serif italic text-[#D32F2F] text-sm leading-none">
-                                            {String(activeIndex + 1).padStart(2, "0")}
-                                        </span>
-                                        <span className="text-[9px] font-mono uppercase tracking-widest text-gray-400">
-                                            of {category.subServices.length}
-                                        </span>
-                                    </div>
+                                        <motion.p variants={child} className="text-gray-300 text-sm sm:text-[15px] leading-[1.7] font-light">
+                                            {activeSub.desc}
+                                        </motion.p>
+                                    </motion.div>
                                 </div>
 
                                 {/* body grid */}
@@ -261,15 +265,8 @@ export default function SubCategoryExplorer({ category }: SubCategoryExplorerPro
                                     variants={childStagger}
                                     initial="enter"
                                     animate="center"
-                                    className="grid grid-cols-1 md:grid-cols-12 gap-x-8 gap-y-4 sm:gap-y-5 px-6 sm:px-8 lg:px-10 pt-4 sm:pt-5 pb-6 sm:pb-8"
+                                    className="grid grid-cols-1 md:grid-cols-12 gap-x-8 gap-y-5 px-4 sm:px-6 lg:px-7 pb-5 sm:pb-7"
                                 >
-                                    {/* description col */}
-                                    <motion.div variants={child} className="md:col-span-12">
-                                        <p className="text-gray-300 text-sm sm:text-[15px] leading-[1.7] font-light max-w-3xl">
-                                            {activeSub.desc}
-                                        </p>
-                                    </motion.div>
-
                                     {/* divider */}
                                     <div className="md:col-span-12 h-px bg-white/[0.05]" />
 

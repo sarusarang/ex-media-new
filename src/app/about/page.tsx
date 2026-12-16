@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import LightRays from "@/components/LightRays";
+import { TextReveal, VIEWPORT_CONFIG } from "@/components/common/MotionPrimitives";
 
 
 
@@ -98,12 +99,12 @@ function FadeUp({ children, delay = 0, className = "" }: {
     children: React.ReactNode; delay?: number; className?: string;
 }) {
     const ref = useRef(null);
-    const inView = useInView(ref, { once: true, margin: "-50px" });
+    const inView = useInView(ref, VIEWPORT_CONFIG);
     return (
         <motion.div ref={ref} className={className}
-            initial={{ opacity: 0, y: 28 }}
+            initial={{ opacity: 0, y: 24 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.65, ease: "easeOut", delay }}
+            transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1], delay }}
         >
             {children}
         </motion.div>
@@ -238,45 +239,49 @@ export default function AboutPage() {
             {/* ══════════════════════════════════
                 §2  OUR STORY & VISION — Warm Cream BG (BIGGER WIDTH)
             ══════════════════════════════════ */}
-            <section className="bg-[#FAF9F6] text-black py-14 md:py-16 border-b border-black/[0.05]">
-                <div className="max-w-[1440px] mx-auto px-6 sm:px-12 lg:px-20">
-                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
-                        <div className="lg:col-span-7 space-y-6">
-                            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-black/[0.04] border border-black/[0.08] text-[10px] font-mono font-bold tracking-[.2em] uppercase text-gray-600">
+            <section className="bg-[#FAF9F6] text-black py-12 sm:py-16 border-b border-black/[0.05]">
+                <div className="container mx-auto px-4 sm:px-6 md:px-12">
+                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+                        <div className="lg:col-span-7 space-y-5 sm:space-y-6">
+                            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black/[0.04] border border-black/[0.08] text-[10px] font-mono font-bold tracking-[.2em] uppercase text-gray-600">
                                 <TrendingUp className="w-3.5 h-3.5 text-[#D32F2F]" /> Origin / Section 01
                             </span>
-                            <h2 className="text-4xl sm:text-5xl md:text-7xl font-serif text-black leading-[1.08] tracking-tight">
-                               Crafting brands with  <br />
+                            <TextReveal as="h2" className="text-3xl sm:text-5xl md:text-6xl font-serif text-black leading-[1.08] tracking-tight">
+                                Crafting brands with <br />
                                 <span className="italic text-gray-500">precision since 2006</span>
-                            </h2>
-                            <p className="text-gray-700 text-lg md:text-xl leading-relaxed font-light">
-                                Exmedia was established in 2006 to bridge the gap between creative artistry and advertising strategy. We believe branding shouldn&apos;t just look compelling — it must perform.
-                            </p>
-                            <p className="text-gray-600 text-base md:text-lg leading-relaxed font-light">
-                                As a dedicated team of creative and strategic specialists, we deliver the latest AI-integrated creatives, execute advanced marketing strategies tailored to each client, and manage our clients&apos; online media and promotion programs end-to-end — ensuring every brand we touch stays current, consistent, and competitive.
-                            </p>
-                            <div className="flex flex-wrap gap-3 pt-3">
+                            </TextReveal>
+                            <TextReveal delay={0.1}>
+                                <p className="text-gray-700 text-base sm:text-lg md:text-xl leading-relaxed font-light">
+                                    Exmedia was established in 2006 to bridge the gap between creative artistry and advertising strategy. We believe branding shouldn&apos;t just look compelling — it must perform.
+                                </p>
+                            </TextReveal>
+                            <TextReveal delay={0.18}>
+                                <p className="text-gray-600 text-sm sm:text-base md:text-lg leading-relaxed font-light">
+                                    As a dedicated team of creative and strategic specialists, we deliver the latest AI-integrated creatives, execute advanced marketing strategies tailored to each client, and manage our clients&apos; online media and promotion programs end-to-end — ensuring every brand we touch stays current, consistent, and competitive.
+                                </p>
+                            </TextReveal>
+                            <div className="flex flex-wrap gap-2.5 sm:gap-3 pt-2">
                                 {capabilities.map((c, i) => (
-                                    <span key={i} className="inline-flex items-center gap-2 px-5 py-2.5 bg-black/[0.03] border border-black/[0.07] rounded-xl text-xs font-mono text-gray-700 font-medium">
-                                        <c.icon className="w-4 h-4 text-[#D32F2F]" /> {c.label}
+                                    <span key={i} className="inline-flex items-center gap-2 px-3.5 sm:px-5 py-2 sm:py-2.5 bg-black/[0.03] border border-black/[0.07] rounded-xl text-[11px] sm:text-xs font-mono text-gray-700 font-medium">
+                                        <c.icon className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#D32F2F]" /> {c.label}
                                     </span>
                                 ))}
                             </div>
                         </div>
-                        <div className="lg:col-span-5 w-full">
-                            <div className="relative h-[320px] sm:h-[420px] md:h-[480px] w-full">
-                                <div className="absolute top-0 right-0 w-[85%] h-[82%] rounded-3xl overflow-hidden shadow-2xl border border-black/5">
-                                    <img src="/600 X 400-01.jpg.jpeg" alt="Collaboration" className="w-full h-full object-cover" />
+                        <FadeUp delay={0.15} className="lg:col-span-5 w-full">
+                            <div className="relative h-[280px] sm:h-[380px] md:h-[460px] w-full">
+                                <div className="absolute top-0 right-0 w-[85%] h-[82%] rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border border-black/5">
+                                    <img src="/about/600 X 400-01.jpg.jpeg" alt="Collaboration" loading="lazy" className="w-full h-full object-cover" />
                                 </div>
-                                <div className="absolute bottom-0 left-0 w-[58%] h-[58%] rounded-3xl overflow-hidden shadow-2xl border border-white/50">
-                                    <img src="/600 X 400-01.jpg.jpeg" alt="Workspace" className="w-full h-full object-cover" />
+                                <div className="absolute bottom-0 left-0 w-[58%] h-[58%] rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border border-white/50">
+                                    <img src="/about/600 X 400-01.jpg.jpeg" alt="Workspace" loading="lazy" className="w-full h-full object-cover" />
                                 </div>
                                 <div className="absolute top-[45%] left-[25%] bg-white border border-gray-100 rounded-2xl px-6 py-4 shadow-2xl hidden sm:block">
                                     <p className="text-2xl font-bold font-mono text-black leading-none">Est. 2006</p>
                                     <p className="text-[10px] font-mono text-gray-400 tracking-widest uppercase mt-1">Studio / Kozhikode</p>
                                 </div>
                             </div>
-                        </div>
+                        </FadeUp>
                     </div>
                 </div>
             </section>
@@ -287,11 +292,11 @@ export default function AboutPage() {
             {/* ══════════════════════════════════
                 §3  METRICS & PROOF — Sleek Dark BG (LARGER METRICS & COUNT-UP ANIMATION)
             ══════════════════════════════════ */}
-            <section className="bg-[#0B0B0B] py-12 md:py-14 border-b border-white/[0.05]">
-                <div className="max-w-[1440px] mx-auto px-6 sm:px-12 lg:px-20">
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
+            <section className="bg-[#0B0B0B] py-10 sm:py-14 border-b border-white/[0.05]">
+                <div className="container mx-auto px-4 sm:px-6 md:px-12">
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 md:gap-5">
                         {stats.map((s, i) => (
-                            <FadeUp key={i} delay={i * 0.08} className="flex flex-col items-center text-center gap-2 p-10 bg-white/[0.02] border border-white/[0.04] rounded-3xl hover:border-white/[0.08] transition-colors w-full">
+                            <FadeUp key={i} delay={i * 0.08} className="flex flex-col items-center text-center gap-2 p-6 sm:p-8 md:p-10 bg-white/[0.02] border border-white/[0.04] rounded-2xl sm:rounded-3xl hover:border-white/[0.08] transition-colors w-full">
                                 <s.icon className="w-5 h-5 text-[#D32F2F] mb-1" />
                                 <p className="text-5xl md:text-7xl font-serif font-semibold text-white tracking-tight leading-none">
                                     <CountUp end={s.endVal} suffix={s.suffix} />
@@ -352,18 +357,20 @@ export default function AboutPage() {
             {/* ══════════════════════════════════
                 §5  STUDIO & PROCESS GALLERY — Asymmetric 1-big + 5-small with Lightbox
             ══════════════════════════════════ */}
-            <section className="bg-[#FAF9F6] text-black py-14 md:py-16 border-b border-black/[0.05]">
-                <div className="max-w-[1440px] mx-auto px-6 sm:px-12 lg:px-20">
-                    <div className="text-center mb-12">
-                        <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-black/[0.04] border border-black/[0.08] text-[10px] font-mono font-bold tracking-[.2em] uppercase text-gray-500 mb-4">
+            <section className="bg-[#FAF9F6] text-black py-12 sm:py-16 border-b border-black/[0.05]">
+                <div className="container mx-auto px-4 sm:px-6 md:px-12">
+                    <div className="text-center mb-10 sm:mb-12">
+                        <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black/[0.04] border border-black/[0.08] text-[10px] font-mono font-bold tracking-[.2em] uppercase text-gray-500 mb-4">
                             <Camera className="w-3.5 h-3.5 text-[#D32F2F]" /> Space / Section 04
                         </span>
-                        <h2 className="text-4xl sm:text-5xl md:text-6xl font-serif text-black leading-tight tracking-tight">
+                        <TextReveal as="h2" className="text-3xl sm:text-5xl md:text-6xl font-serif text-black leading-tight tracking-tight">
                             Inside the <span className="italic text-gray-400">EX Media Labs</span>
-                        </h2>
-                        <p className="text-gray-500 text-base md:text-lg max-w-xl mx-auto mt-4 font-light leading-relaxed">
-                            A quick glimpse into where our design systems are constructed and high-fidelity video graded.
-                        </p>
+                        </TextReveal>
+                        <TextReveal delay={0.12} className="max-w-xl mx-auto mt-3 sm:mt-4">
+                            <p className="text-gray-500 text-sm sm:text-base md:text-lg font-light leading-relaxed">
+                                A quick glimpse into where our design systems are constructed and high-fidelity video graded.
+                            </p>
+                        </TextReveal>
                     </div>
 
                     {/* === Asymmetric Gallery Grid === */}
@@ -465,32 +472,34 @@ export default function AboutPage() {
             {/* ══════════════════════════════════
                 §6  VALUES — Editorial Dark BG (BIGGER CARDS)
             ══════════════════════════════════ */}
-            <section className="bg-[#050505] text-white py-14 md:py-16 border-b border-white/[0.05]">
-                <div className="max-w-[1440px] mx-auto px-6 sm:px-12 lg:px-20">
-                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-start">
-                        <div className="lg:col-span-5 lg:sticky lg:top-32 space-y-6">
-                            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/[0.04] border border-white/[0.08] text-[10px] font-mono font-bold tracking-[.2em] uppercase text-gray-400">
+            <section className="bg-[#050505] text-white py-12 sm:py-16 border-b border-white/[0.05]">
+                <div className="container mx-auto px-4 sm:px-6 md:px-12">
+                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+                        <div className="lg:col-span-5 lg:sticky lg:top-32 space-y-5">
+                            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.08] text-[10px] font-mono font-bold tracking-[.2em] uppercase text-gray-400">
                                 <Heart className="w-3.5 h-3.5 text-[#D32F2F]" /> Pillars / Section 05
                             </span>
-                            <h2 className="text-4xl sm:text-5xl md:text-6xl font-serif text-white leading-tight tracking-tight">
+                            <TextReveal as="h2" className="text-3xl sm:text-5xl md:text-6xl font-serif text-white leading-tight tracking-tight">
                                 Core principles we<br />
                                 <span className="italic text-gray-500">refuse to compromise.</span>
-                            </h2>
-                            <p className="text-gray-400 text-base md:text-lg leading-relaxed font-light">
-                                From branding and advertisement to AI-powered creatives and full online media management — we help businesses stay relevant, visible, and ahead of the curve. Let&apos;s build something extraordinary together.
-                            </p>
+                            </TextReveal>
+                            <TextReveal delay={0.12}>
+                                <p className="text-gray-400 text-sm sm:text-base md:text-lg leading-relaxed font-light">
+                                    From branding and advertisement to AI-powered creatives and full online media management — we help businesses stay relevant, visible, and ahead of the curve. Let&apos;s build something extraordinary together.
+                                </p>
+                            </TextReveal>
                         </div>
 
-                        <div className="lg:col-span-7 flex flex-col gap-6">
+                        <div className="lg:col-span-7 flex flex-col gap-4 sm:gap-5">
                             {values.map((v, i) => (
                                 <FadeUp key={i} delay={i * 0.08}>
-                                    <div className="group flex gap-6 items-start p-8 bg-[#0E0E0E] border border-white/[0.06] rounded-3xl hover:border-white/[0.12] hover:bg-white/[0.01] transition-all duration-300">
+                                    <div className="group flex gap-4 sm:gap-6 items-start p-5 sm:p-7 bg-[#0E0E0E] border border-white/[0.06] rounded-2xl sm:rounded-3xl hover:border-white/[0.12] hover:bg-white/[0.01] transition-all duration-300">
                                         <div className="text-xs font-mono font-bold text-gray-600 mt-1 shrink-0">{v.num}</div>
-                                        <div className="w-12 h-12 rounded-2xl flex items-center justify-center shrink-0" style={{ background: `${v.color}12`, border: `1.5px solid ${v.color}25` }}>
-                                            <v.icon className="w-5.5 h-5.5" style={{ color: v.color }} />
+                                        <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl flex items-center justify-center shrink-0" style={{ background: `${v.color}12`, border: `1.5px solid ${v.color}25` }}>
+                                            <v.icon className="w-5 h-5" style={{ color: v.color }} />
                                         </div>
                                         <div>
-                                            <h3 className="text-xl font-bold text-white mb-2">{v.title}</h3>
+                                            <h3 className="text-lg sm:text-xl font-bold text-white mb-1.5">{v.title}</h3>
                                             <p className="text-gray-400 text-sm md:text-base leading-relaxed font-light">{v.desc}</p>
                                         </div>
                                     </div>
@@ -509,32 +518,34 @@ export default function AboutPage() {
             {/* ══════════════════════════════════
                 §7  FREQUENTLY ASKED QUESTIONS — Dark Charcoal BG (NEW SECTION)
             ══════════════════════════════════ */}
-            <section className="bg-[#0C0C0C] text-white py-14 md:py-16 border-b border-white/[0.05]">
+            <section className="bg-[#0C0C0C] text-white py-12 sm:py-16 border-b border-white/[0.05]">
 
-                <div className="max-w-[1440px] mx-auto px-6 sm:px-12 lg:px-20">
+                <div className="container mx-auto px-4 sm:px-6 md:px-12">
 
-                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
+                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
 
-                        <div className="lg:col-span-5 space-y-6">
-                            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/[0.04] border border-white/[0.08] text-[10px] font-mono font-bold tracking-[.2em] uppercase text-gray-400">
+                        <div className="lg:col-span-5 space-y-5">
+                            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.08] text-[10px] font-mono font-bold tracking-[.2em] uppercase text-gray-400">
                                 <HelpCircle className="w-3.5 h-3.5 text-[#D32F2F]" /> FAQ / Section 06
                             </span>
-                            <h2 className="text-4xl sm:text-5xl md:text-6xl font-serif text-white leading-tight tracking-tight">
+                            <TextReveal as="h2" className="text-3xl sm:text-5xl md:text-6xl font-serif text-white leading-tight tracking-tight">
                                 Answers to <span className="italic text-gray-400">Key Questions</span>
-                            </h2>
-                            <p className="text-gray-400 text-base md:text-lg leading-relaxed font-light">
-                                Find answers to common questions about our pipeline, file delivery, code transfers, and post-launch support.
-                            </p>
+                            </TextReveal>
+                            <TextReveal delay={0.12}>
+                                <p className="text-gray-400 text-sm sm:text-base md:text-lg leading-relaxed font-light">
+                                    Find answers to common questions about our pipeline, file delivery, code transfers, and post-launch support.
+                                </p>
+                            </TextReveal>
                         </div>
 
-                        <div className="lg:col-span-7 space-y-4">
+                        <div className="lg:col-span-7 space-y-3.5 sm:space-y-4">
                             {faqs.map((faq, idx) => {
                                 const isOpen = openFaq === idx;
                                 return (
                                     <FadeUp key={idx} delay={idx * 0.05}>
                                         <div
                                             onClick={() => setOpenFaq(isOpen ? null : idx)}
-                                            className="cursor-pointer p-6 sm:p-8 rounded-3xl bg-[#0E0E0E] border border-white/[0.05] hover:border-white/[0.1] transition-all duration-300"
+                                            className="cursor-pointer p-5 sm:p-7 rounded-2xl sm:rounded-3xl bg-[#0E0E0E] border border-white/[0.05] hover:border-white/[0.1] transition-all duration-300"
                                         >
                                             <div className="flex justify-between items-center gap-4">
                                                 <h3 className="text-base sm:text-lg font-bold text-white leading-snug">{faq.q}</h3>
@@ -581,7 +592,7 @@ function GalleryCard({
 }) {
     return (
         <div
-            className={`group relative overflow-hidden rounded-2xl cursor-pointer w-full ${tall ? "h-[520px] sm:h-[600px] md:h-[640px]" : "h-[300px] sm:h-[340px]"
+            className={`group relative overflow-hidden rounded-2xl cursor-pointer w-full ${tall ? "h-[280px] sm:h-[440px] md:h-[580px]" : "h-[240px] sm:h-[280px]"
                 } shadow-sm border border-black/5`}
             onClick={() => onOpen(item)}
         >

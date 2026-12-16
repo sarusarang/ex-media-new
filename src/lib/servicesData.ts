@@ -36,8 +36,8 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "Develops strategic brand positioning that defines your unique market identity, strengthens customer perception, builds competitive advantage, and creates consistent brand experiences that drive long-term business growth.",
                 chooseUs: ["Brand Identity & Market Positioning", "Target Audience & Customer Insights", "Competitive Brand Analysis", "Brand Value Proposition Development"],
                 deliverables: ["Comprehensive Brand Strategy Document", "Unique Positioning Statement", "Brand Messaging Framework", "Brand Growth & Implementation Roadmap"],
-                image: "/800 X 608 branding and positioning.jpg.jpeg",
-                speImg: "/BRAND STRATEGY 1200X797.jpg.jpeg"
+                image: "/services/branding/cards/800 X 608 branding and positioning.jpg.jpeg",
+                speImg: "/services/branding/specialisations/BRAND STRATEGY 1200X797.jpg.jpeg"
             },
             {
                 name: "Visual Identity & Creative Design",
@@ -45,8 +45,8 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "Creates impactful visual identities that reflect your brand personality, enhance recognition, ensure consistency across platforms, and deliver compelling creative designs that inspire trust, engagement, and lasting impressions.",
                 chooseUs: ["Logo & Brand Identity Design", "Brand Color Palette & Typography", "Marketing & Corporate Collateral Design", "Digital & Print Creative Solutions"],
                 deliverables: ["Professional Logo & Brand Identity System", "Brand Style Guidelines", "Marketing Collateral Design Package", "Social Media & Digital Creative Assets"],
-                image: "/800 X 608 Visual & Design.jpg.jpeg",
-                speImg:"/1200 X 797 visual & design.jpg.jpeg"
+                image: "/services/branding/cards/800 X 608 Visual & Design.jpg.jpeg",
+                speImg: "/services/branding/specialisations/1200 X 797 visual & design.jpg.jpeg"
             },
             {
                 name: "Digital Branding & Online Presence",
@@ -54,8 +54,8 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "Builds powerful digital brands through strategic online presence, engaging content, optimized platforms, and consistent customer experiences that increase visibility, credibility, audience engagement, and sustainable business growth.",
                 chooseUs: ["Website & Digital Experience", "Social Media Branding", "Search Engine Visibility (SEO)", "Content Strategy & Online Engagement"],
                 deliverables: ["Responsive Business Website", "Social Media Brand Kit", "SEO & Digital Visibility Strategy", "Content Calendar & Brand Guidelines"],
-                image: "/800 X 608 Digital Branding-03.jpg.jpeg",
-                speImg:"/1200 X 797 VISUAL & BRANDING.jpg.jpeg"
+                image: "/services/branding/cards/800 X 608 Digital Branding-03.jpg.jpeg",
+                speImg: "/services/branding/specialisations/1200 X 797 VISUAL & BRANDING.jpg.jpeg"
             },
             {
                 name: "Advertising & Media Communication",
@@ -63,8 +63,8 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "Delivers result-driven advertising and integrated media communication strategies that maximize brand visibility, engage target audiences, strengthen market presence, and generate measurable business growth across digital and traditional platforms.",
                 chooseUs: ["Integrated Advertising Campaigns", "Digital & Traditional Media Planning", "Brand Communication Strategy", "Performance Marketing & Audience Engagement"],
                 deliverables: ["End-to-End Advertising Campaign Plan", "Media Planning & Buying Strategy", "Creative Advertising Assets", "Campaign Performance Analytics & Optimization"],
-                image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1000&auto=format&fit=crop",
-                speImg:"/1200 X 797 advertisement.jpg.jpeg"
+                image: "/services/branding/cards/800-608 ADVERTISING MEDIA COMMUNICATION.jpg.jpeg",
+                speImg: "/services/branding/specialisations/1200 X 797 advertisement.jpg.jpeg"
             },
             {
                 name: "Public Relations & Reputation Management",
@@ -73,7 +73,7 @@ export const servicesData: Record<string, CategoryData> = {
                 chooseUs: ["Media Relations & Press Communication", "Corporate Reputation Management", "Crisis Communication Planning", "Stakeholder & Community Engagement"],
                 deliverables: ["Public Relations Strategy", "Press Releases & Media Kits", "Crisis Communication Framework", "Reputation Monitoring & Performance Reports"],
                 image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1000&auto=format&fit=crop",
-                speImg:"/1200 X 797 public relation & reputation management.jpg.jpeg"
+                speImg: "/services/branding/specialisations/1200 X 797 public relation & reputation management.jpg.jpeg"
             }
         ],
         process: [
@@ -82,42 +82,42 @@ export const servicesData: Record<string, CategoryData> = {
                 title: "Discovery & Research",
                 desc: "Discovery and Research is the critical foundation where Exmedia uncovers a brand’s core DNA. Through deep-dive audits, competitor benchmarking, and audience profiling, we transform raw data into actionable insights, ensuring every creative decision is strategically aligned with your business goals.",
                 details: "Client Onboarding | Market & Competitor Analysis | Audience Profiling",
-                image: "/discovery 1000x667.jpg.jpeg"
+                image: "/services/branding/process/discovery 1000x667.jpg.jpeg"
             },
             {
                 step: "02",
                 title: "Brand Strategy",
                 desc: "Brand Strategy is the architectural blueprint that defines your market position and purpose. At Exmedia, we translate insights into a clear roadmap, establishing your brand’s unique voice, core values, and competitive edge. This strategic \"DNA\" ensures every marketing effort resonates deeply with your audience and drives long-term growth.",
                 details: "Positioning Statement | Core Values & Mission | Brand Personality",
-                image: "/brand-asset- stategy- 800X533.jpg.jpeg"
+                image: "/deliverables/branding/brand-asset- stategy- 800X533.jpg.jpeg"
             },
             {
                 step: "03",
                 title: "Visual Identity Design",
                 desc: "Exmedia’s Visual Identity Design transforms abstract strategy into a striking aesthetic reality. We engineer iconic logos, intentional color palettes, and cohesive typography that capture your brand’s essence. This \"visual language\" ensures an unforgettable first impression and a consistent, professional presence across all physical and digital touchpoints.",
                 details: "Logo Engineering | Color Psychology | Typography & Imagery | Brand Guidelines",
-                image: "/visual 1000x667.jpg.jpeg"
+                image: "/services/branding/process/visual 1000x667.jpg.jpeg"
             },
             {
                 step: "04",
                 title: "Content & Creative Development",
                 desc: "Exmedia’s Content & Creative Development breathes life into your brand through compelling storytelling and high-impact design. From persuasive copywriting to stunning multimedia production, we craft tailor-made assets that engage your audience emotionally. Our focus is on creating consistent, \"scroll-stopping\" content that effectively communicates your message across all channels.",
                 details: "Messaging & Copywriting | Multimedia Production",
-                image: "/content and creative 1000x667.jpg.jpeg"
+                image: "/services/branding/process/content and creative 1000x667.jpg.jpeg"
             },
             {
                 step: "05",
                 title: "Advertisement & Implementation",
                 desc: "Exmedia’s Proposed Advertisement & Implementation delivers strategic, result-driven campaigns designed to build strong brand visibility and market impact. From research and creative development to multi-channel execution and performance monitoring, Exmedia ensures seamless implementation across digital and traditional platforms, maximizing reach, engagement, and measurable business growth nationally and internationally.",
                 details: "Media Planning | Digital Marketing | Physical Branding",
-                image: "/advertisement-process1000x667.jpg.jpeg"
+                image: "/services/branding/process/advertisement-process1000x667.jpg.jpeg"
             },
             {
                 step: "06",
                 title: "Monitoring & Evolution",
                 desc: "exmedia’s Brand Monitoring & Evolution ensures your identity remains relevant in a shifting market. We track performance through data analytics and audience feedback, identifying opportunities for growth. By refining strategies and updating visuals, we transform your brand from a static image into a living, breathing entity that scales with success.",
                 details: "Performance Tracking | Feedback Loops | Brand Refreshing",
-                image: "/monitoring-process-1000x667.jpg.jpeg"
+                image: "/services/branding/process/monitoring-process-1000x667.jpg.jpeg"
             }
         ]
     },
@@ -132,7 +132,7 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "Designs distinctive brand identities that communicate your vision, strengthen recognition, establish credibility, and create memorable visual experiences that connect with audiences across every customer touchpoint.",
                 chooseUs: ["Logo & Brand Identity Design", "Brand Naming & Visual Systems", "Typography & Color Strategy", "Corporate Stationery & Brand Collateral"],
                 deliverables: ["Professional Logo Design", "Complete Brand Identity System", "Brand Style Guide", "Corporate Branding & Marketing Assets"],
-                image: "https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=1200&auto=format&fit=crop"
+                image: "/services/experience/cards/800-608_IDENTITY BRANDING DSGN.jpg.jpeg"
             },
             {
                 name: "Marketing & Promotional Design",
@@ -140,7 +140,7 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "Creates impactful marketing and promotional designs that capture attention, communicate brand messages effectively, enhance customer engagement, and drive successful campaigns across print, digital, and outdoor media.",
                 chooseUs: ["Campaign & Advertising Creatives", "Print & Digital Marketing Materials", "Promotional Branding Solutions", "Social Media Creative Design"],
                 deliverables: ["Marketing Campaign Design Package", "Brochures, Flyers & Posters", "Social Media Creative Assets", "Outdoor Advertising & Promotional Graphics"],
-                image: "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?q=80&w=1200&auto=format&fit=crop"
+                image: "/services/experience/cards/800-608-MARKETING PROMOTIONAL DSGN   (2).jpg.jpeg"
             },
             {
                 name: "UI/UX & Digital Asset Design",
@@ -148,7 +148,7 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "Our intuitive user interfaces and engaging digital assets that enhance user experiences, strengthen brand consistency, improve usability, and drive meaningful interactions across websites, mobile applications, and digital platforms.",
                 chooseUs: ["UI/UX Research & Wireframing", "Website & Mobile App Interface Design", "User Experience Optimization", "Digital Asset & Icon Design"],
                 deliverables: ["UI/UX Design System", "Interactive Wireframes & Prototypes", "Website & Mobile App UI Designs", "Custom Digital Assets & Icon Library"],
-                image: "https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?q=80&w=1200&auto=format&fit=crop"
+                image: "/services/experience/cards/800-608-UI UX ASSET.jpg.jpeg"
             },
             {
                 name: "Packaging & Environmental Design",
@@ -156,7 +156,7 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "We provide innovative packaging and environmental designs that elevate product appeal, reinforce brand identity, enhance customer experiences, and deliver memorable visual impact across retail and physical spaces.",
                 chooseUs: ["Product Packaging Design", "Retail & Point-of-Sale Branding", "Exhibition & Event Space Design", "Signage & Environmental Graphics"],
                 deliverables: ["Custom Packaging Design System", "Product Labels & Packaging Artwork", "Retail Display & Signage Designs", "Exhibition Booth & Environmental Graphics Package"],
-                image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=80&w=1200&auto=format&fit=crop"
+                image: "/services/experience/cards/800-608-PACKAGING ENIVIRONMENTAL MARKETING PROMOTIONAL DSGN.jpg.jpeg"
             },
             {
                 name: "Motion Graphics & Video Design",
@@ -164,7 +164,7 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "Produces engaging motion graphics and professional video content that communicate brand stories, captivate audiences, enhance digital engagement, and deliver impactful visual experiences across every marketing platform.",
                 chooseUs: ["Motion Graphics & Animation", "Corporate & Promotional Videos", "Social Media Video Content", "2D/3D Visual Storytelling"],
                 deliverables: ["Motion Graphics & Animated Videos", "Corporate & Brand Promotional Films", "Social Media Video Creatives", "Product Explainer & Commercial Videos"],
-                image: "https://images.unsplash.com/photo-1508921912186-1d1a45ebb3c1?q=80&w=1200&auto=format&fit=crop"
+                image: "/services/experience/cards/800-608-MOTION GRAPHICS VEDIO DSGN.jpg.jpeg"
             },
             {
                 name: "Publication & Editorial Design",
@@ -172,7 +172,7 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "Delivers professional publication and editorial designs that communicate information clearly, strengthen brand credibility, enhance readability, and create visually engaging print and digital publishing experiences.",
                 chooseUs: ["Magazine & Book Design", "Brochure & Catalogue Layout", "Annual Report & Corporate Publications", "Digital Publications & eBooks"],
                 deliverables: ["Magazine & Book Layout Design", "Brochures, Catalogues & Company Profiles", "Annual Reports & Corporate Publications", "Interactive PDF & eBook Designs"],
-                image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop"
+                image: "/services/experience/cards/800-608-PUBLICATION EDITORIAL DSGN.jpg.jpeg"
             }
         ],
         process: [

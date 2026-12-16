@@ -2,6 +2,7 @@
 import { useState } from 'react';
 import { motion, Variants } from "framer-motion";
 import { Linkedin, Send, ChevronDown, User, Briefcase, Mail, Phone, CheckCircle2 } from "lucide-react";
+import { TextReveal, VIEWPORT_CONFIG } from "./MotionPrimitives";
 
 
 
@@ -68,32 +69,34 @@ export default function EnquiryForm() {
             </div>
 
 
-            <div className="container mx-auto px-4 md:px-24 lg:px-24 relative z-10">
+            <div className="container mx-auto px-4 sm:px-6 md:px-12 lg:px-20 relative z-10">
 
 
-                <div className="flex flex-col lg:flex-row gap-16 lg:gap-24 items-center">
+                <div className="flex flex-col lg:flex-row gap-10 sm:gap-14 lg:gap-20 items-center">
 
 
                     {/* Left Column: Content & Profile */}
                     <motion.div
                         initial="hidden"
                         whileInView="visible"
-                        viewport={{ once: true, margin: "-100px" }}
+                        viewport={VIEWPORT_CONFIG}
                         variants={containerVariants}
-                        className="w-full lg:w-5/12 xl:w-1/2 flex flex-col space-y-12"
+                        className="w-full lg:w-5/12 xl:w-1/2 flex flex-col space-y-8 sm:space-y-10"
                     >
 
 
-                        <motion.div variants={itemVariants} className="space-y-6">
+                        <motion.div variants={itemVariants} className="space-y-4 sm:space-y-6">
 
-                            <h2 className="text-5xl md:text-6xl lg:text-7xl font-serif font-medium tracking-tight text-white leading-tight">
+                            <TextReveal as="h2" className="text-3xl sm:text-5xl lg:text-6xl font-serif font-medium tracking-tight text-white leading-tight">
                                 We Are Happy to <br />
                                 <span className="text-transparent bg-clip-text bg-linear-to-r from-[#D32F2F] to-red-400 italic">Help You</span>
-                            </h2>
+                            </TextReveal>
 
-                            <p className="text-lg md:text-xl text-gray-400 font-light leading-relaxed max-w-lg">
-                                With touchpoints across numerous verticals and a passionate team at the helm, we have what it takes to give your brand the digital evolution.
-                            </p>
+                            <TextReveal delay={0.12} className="max-w-lg">
+                                <p className="text-base sm:text-lg md:text-xl text-gray-400 font-light leading-relaxed">
+                                    With touchpoints across numerous verticals and a passionate team at the helm, we have what it takes to give your brand the digital evolution.
+                                </p>
+                            </TextReveal>
 
                         </motion.div>
 
@@ -149,12 +152,12 @@ export default function EnquiryForm() {
                     <motion.div
                         initial={{ opacity: 0, x: 20 }}
                         whileInView={{ opacity: 1, x: 0 }}
-                        viewport={{ once: true, margin: "-100px" }}
-                        transition={{ duration: 0.8, delay: 0.3 }}
+                        viewport={VIEWPORT_CONFIG}
+                        transition={{ duration: 0.75, delay: 0.2 }}
                         className="w-full lg:w-7/12 xl:w-1/2"
                     >
 
-                        <div className="bg-[#0d0d0d] border border-white/5 rounded-[2.5rem] p-8 md:p-12 shadow-[0_0_50px_rgba(0,0,0,0.5)] relative overflow-hidden">
+                        <div className="bg-[#0d0d0d] border border-white/5 rounded-2xl sm:rounded-[2.5rem] p-5 sm:p-8 md:p-12 shadow-[0_0_50px_rgba(0,0,0,0.5)] relative overflow-hidden">
 
 
                             {/* Form Header Glow */}
@@ -179,10 +182,10 @@ export default function EnquiryForm() {
                                     </button>
                                 </div>
                             ) : (
-                                <form onSubmit={handleFormSubmit} className="space-y-8 relative z-10">
+                                <form onSubmit={handleFormSubmit} className="space-y-6 sm:space-y-8 relative z-10">
 
 
-                                <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-8">
 
 
                                     <div className="space-y-3 group">
@@ -222,7 +225,7 @@ export default function EnquiryForm() {
                                 </div>
 
 
-                                <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-8">
 
                                     <div className="space-y-3 group">
                                         <label className="text-sm font-medium text-gray-400 group-focus-within:text-[#D32F2F] transition-colors flex items-center gap-2">

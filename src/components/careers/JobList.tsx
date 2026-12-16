@@ -69,7 +69,7 @@ export default function JobList({ jobs = initialJobs, onApply }: JobListProps) {
                                 animate={{ opacity: 1, y: 0 }}
                                 exit={{ opacity: 0, scale: 0.98 }}
                                 transition={{ duration: 0.3 }}
-                                className={`group bg-[#0b0b0b] border transition-all duration-300 rounded-3xl overflow-hidden ${
+                                className={`group bg-[#0b0b0b] border transition-all duration-300 rounded-2xl sm:rounded-3xl overflow-hidden ${
                                     isExpanded
                                         ? "border-white/30 shadow-2xl bg-[#0e0e0e]"
                                         : "border-white/10 hover:border-white/20 hover:bg-[#0e0e0e]/80"
@@ -78,7 +78,7 @@ export default function JobList({ jobs = initialJobs, onApply }: JobListProps) {
                                 {/* Header / Card Summary */}
                                 <div
                                     onClick={() => toggleExpand(job.id)}
-                                    className="p-6 sm:p-8 cursor-pointer flex flex-col md:flex-row md:items-center justify-between gap-6"
+                                    className="p-5 sm:p-7 cursor-pointer flex flex-col md:flex-row md:items-center justify-between gap-5 sm:gap-6"
                                 >
                                     <div className="space-y-3 flex-1">
                                         <div className="flex flex-wrap items-center gap-3">

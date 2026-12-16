@@ -4,6 +4,7 @@ import { useRef } from "react";
 import { motion } from "framer-motion";
 import { ArrowUpRight, Palette,Megaphone, Clapperboard, Lightbulb } from "lucide-react";
 import Link from "next/link";
+import { TextReveal } from "../common/MotionPrimitives";
 
 
 
@@ -77,55 +78,49 @@ export default function AnimatedServices() {
     return (
 
 
-        <section ref={sectionRef} className="w-full bg-white text-black py-14 md:py-10 px-4 md:px-12 lg:px-16 overflow-hidden relative">
+        <section ref={sectionRef} className="w-full bg-white text-black py-12 sm:py-16 md:py-20 px-4 sm:px-6 md:px-12 lg:px-16 overflow-hidden relative">
 
 
             <div className="w-full mx-auto">
 
 
-                <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-10 md:mb-20">
+                <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-10 sm:mb-14 md:mb-16">
 
 
-                    <motion.div
-                        initial={{ opacity: 0, y: 50, filter: "blur(10px)" }}
-                        whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-                        viewport={{ once: true, amount: 0.3 }}
-                        transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
-                        className="max-w-2xl"
-                    >
+                    <div className="max-w-2xl">
 
-                        <div className="inline-flex items-center gap-3 mb-6">
+                        <motion.div
+                            initial={{ opacity: 0, x: -20 }}
+                            whileInView={{ opacity: 1, x: 0 }}
+                            viewport={{ once: true, amount: 0.12 }}
+                            transition={{ duration: 0.6 }}
+                            className="inline-flex items-center gap-3 mb-4 sm:mb-6"
+                        >
 
-                            <span className="w-12 h-px bg-black/30"></span>
+                            <span className="w-10 sm:w-12 h-px bg-black/30"></span>
 
-                            <span className="text-sm font-semibold tracking-widest uppercase text-gray-600">Our Expertise</span>
+                            <span className="text-xs sm:text-sm font-semibold tracking-widest uppercase text-gray-600">Our Expertise</span>
 
-                        </div>
+                        </motion.div>
 
-                        <h2 className="text-5xl md:text-7xl lg:text-8xl font-serif font-medium tracking-tight leading-[1.1]">
+                        <TextReveal as="h2" className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-serif font-medium tracking-tight leading-[1.08]">
 
                             Shaping the <br className="hidden md:block" />
 
                             <span className="italic text-gray-500">digital frontier.</span>
 
-                        </h2>
+                        </TextReveal>
 
-                    </motion.div>
+                    </div>
 
 
-                    <motion.div
-                        initial={{ opacity: 0, x: 30, filter: "blur(10px)" }}
-                        whileInView={{ opacity: 1, x: 0, filter: "blur(0px)" }}
-                        viewport={{ once: true, amount: 0.3 }}
-                        transition={{ duration: 1, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-                        className="mt-10 md:mt-0"
-                    >
+                    <TextReveal delay={0.15} className="mt-6 md:mt-0 max-w-sm">
 
-                        <p className="text-lg md:text-xl text-gray-600 max-w-sm leading-relaxed">
+                        <p className="text-base sm:text-lg md:text-xl text-gray-600 leading-relaxed">
                             We merge strategic thinking with world-class execution to deliver solutions that drive immediate impact and long-term growth.
                         </p>
 
-                    </motion.div>
+                    </TextReveal>
 
 
                 </div>
@@ -136,8 +131,8 @@ export default function AnimatedServices() {
                     variants={containerVariants}
                     initial="hidden"
                     whileInView="visible"
-                    viewport={{ once: true, amount: 0.2 }}
-                    className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-6"
+                    viewport={{ once: true, amount: 0.08 }}
+                    className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6 auto-rows-fr"
                 >
 
 
@@ -147,7 +142,7 @@ export default function AnimatedServices() {
                             <motion.div
                                 variants={itemVariants}
                                 whileHover={{ y: -8, transition: { duration: 0.3, ease: "easeOut" } }}
-                                className="group relative bg-white border border-gray-400 hover:border-black/5 p-8 md:p-10 rounded-[2rem] transition-all duration-500 flex flex-col h-full shadow-[0_4px_20px_-10px_rgba(0,0,0,0.02)] hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,0.05)] overflow-hidden cursor-pointer"
+                                className="group relative bg-white border border-gray-300 hover:border-black/15 p-6 sm:p-8 rounded-2xl sm:rounded-[2rem] transition-all duration-500 flex flex-col h-full shadow-[0_4px_20px_-10px_rgba(0,0,0,0.02)] hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,0.06)] overflow-hidden cursor-pointer"
                             >
 
                                 {/* Subtle modern background gradient element on hover */}

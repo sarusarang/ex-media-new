@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { ArrowUpRight, Sparkles } from "lucide-react";
+import { TextReveal, VIEWPORT_CONFIG } from "@/components/common/MotionPrimitives";
 
 
 
@@ -12,7 +13,7 @@ export default function OurPartners() {
     return (
 
 
-        <section className="bg-white text-black py-16 mx-2 md:mx-6 mb-12 md:mb-16 rounded-[3rem] md:rounded-[5rem] shadow-2xl overflow-hidden relative border border-gray-100">
+        <section className="bg-white text-black py-12 sm:py-16 mx-2 sm:mx-4 md:mx-6 mb-10 md:mb-14 rounded-[2rem] sm:rounded-[3rem] md:rounded-[4rem] shadow-2xl overflow-hidden relative border border-gray-100">
 
 
             {/* Background subtle noise and glow */}
@@ -21,59 +22,49 @@ export default function OurPartners() {
             <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-linear-to-tr from-rose-50/50 to-transparent rounded-full blur-3xl opacity-50 pointer-events-none"></div>
 
 
-            <div className="container mx-auto px-4 md:px-12 relative z-10">
+            <div className="container mx-auto px-4 sm:px-6 md:px-12 relative z-10">
 
 
                 {/* Section Header */}
-                <div className="flex flex-col items-center text-center mb-16 md:mb-16">
+                <div className="flex flex-col items-center text-center mb-10 sm:mb-14">
 
 
                     <motion.div
                         initial={{ opacity: 0, scale: 0.8 }}
                         whileInView={{ opacity: 1, scale: 1 }}
-                        viewport={{ once: true, margin: "-100px" }}
+                        viewport={VIEWPORT_CONFIG}
                         transition={{ duration: 0.5, type: 'spring' }}
-                        className="inline-flex items-center gap-2 mb-6 px-4 py-2 rounded-full backdrop-blur-xl bg-black/5 border border-black/10 shadow-[0_8px_32px_rgba(0,0,0,0.05)] relative overflow-hidden group/badge"
+                        className="inline-flex items-center gap-2 mb-4 sm:mb-5 px-4 py-1.5 sm:py-2 rounded-full backdrop-blur-xl bg-black/5 border border-black/10 shadow-[0_8px_32px_rgba(0,0,0,0.05)] relative overflow-hidden group/badge"
                     >
-                        <Sparkles className="w-4 h-4 text-[#D32F2F] relative z-10" />
-                        <span className="text-sm font-bold tracking-widest uppercase text-black relative z-10">Industry Leaders</span>
+                        <Sparkles className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#D32F2F] relative z-10" />
+                        <span className="text-xs sm:text-sm font-bold tracking-widest uppercase text-black relative z-10">Industry Leaders</span>
                     </motion.div>
 
-                    <motion.h2
-                        initial={{ opacity: 0, y: 30 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true, margin: "-100px" }}
-                        transition={{ duration: 0.8, ease: "easeOut" }}
-                        className="text-4xl md:text-5xl lg:text-7xl font-serif mb-6 leading-tight text-black"
-                    >
+                    <TextReveal as="h2" delay={0.06} className="text-3xl sm:text-5xl lg:text-6xl font-serif mb-4 sm:mb-5 leading-tight text-black">
                         Our <span className="italic text-gray-500">Ecosystem</span>
-                    </motion.h2>
+                    </TextReveal>
 
-                    <motion.p
-                        initial={{ opacity: 0, y: 30 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true, margin: "-100px" }}
-                        transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-                        className="text-lg md:text-xl text-gray-600 leading-relaxed max-w-3xl font-light"
-                    >
-                        We partner with the world's leading technology platforms to deliver uncompromising performance and absolute dominance in your market sector.
-                    </motion.p>
+                    <TextReveal delay={0.14} className="max-w-2xl">
+                        <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed font-light">
+                            We partner with the world&apos;s leading technology platforms to deliver uncompromising performance and absolute dominance in your market sector.
+                        </p>
+                    </TextReveal>
 
                 </div>
 
 
 
                 {/* Partner Cards Grid */}
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6 auto-rows-fr">
 
 
                     {/* Google Partner Card */}
                     <motion.div
                         initial={{ opacity: 0, y: 40 }}
                         whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true, margin: "-50px" }}
+                        viewport={VIEWPORT_CONFIG}
                         transition={{ duration: 0.6, delay: 0.1, type: "spring", stiffness: 100 }}
-                        className="group relative bg-white p-8 rounded-[2rem] border border-blue-200 hover:border-blue-300 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_40px_-15px_rgba(59,130,246,0.1)] overflow-hidden flex flex-col items-start"
+                        className="h-full group relative bg-white p-6 sm:p-7 rounded-2xl sm:rounded-3xl border border-blue-200 hover:border-blue-300 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_40px_-15px_rgba(59,130,246,0.1)] overflow-hidden flex flex-col items-start"
                     >
 
 
@@ -102,7 +93,7 @@ export default function OurPartners() {
 
 
                         <p className="text-gray-500 leading-relaxed font-light text-sm relative z-10 group-hover:text-gray-700 transition-colors">
-                            As a certified Google Partner, we excel in leveraging Google's expansive ecosystem to drive laser-targeted traffic and maximize your search visibility.
+                            As a certified Google Partner, we excel in leveraging Google&apos;s expansive ecosystem to drive laser-targeted traffic and maximize your search visibility.
                         </p>
 
 
@@ -119,9 +110,9 @@ export default function OurPartners() {
                     <motion.div
                         initial={{ opacity: 0, y: 40 }}
                         whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true, margin: "-50px" }}
+                        viewport={VIEWPORT_CONFIG}
                         transition={{ duration: 0.6, delay: 0.2, type: "spring", stiffness: 100 }}
-                        className="group relative bg-white p-8 rounded-[2rem] border border-indigo-200 hover:border-indigo-300 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_40px_-15px_rgba(79,70,229,0.1)] overflow-hidden flex flex-col items-start"
+                        className="h-full group relative bg-white p-6 sm:p-7 rounded-2xl sm:rounded-3xl border border-indigo-200 hover:border-indigo-300 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_40px_-15px_rgba(79,70,229,0.1)] overflow-hidden flex flex-col items-start"
                     >
 
 
@@ -150,7 +141,7 @@ export default function OurPartners() {
                         <h3 className="text-2xl font-bold mb-4 relative z-10 text-gray-900 group-hover:text-indigo-600 transition-colors">Meta</h3>
 
                         <p className="text-gray-500 leading-relaxed font-light text-sm relative z-10 group-hover:text-gray-700 transition-colors">
-                            We've teamed up with Meta to offer seamless ad management services tailored for Meta platforms, ensuring unrivaled audience engagement.
+                            We&apos;ve teamed up with Meta to offer seamless ad management services tailored for Meta platforms, ensuring unrivaled audience engagement.
                         </p>
 
                         <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-gray-400 group-hover:text-indigo-600 transition-colors relative z-10 mt-auto pt-6">
@@ -165,9 +156,9 @@ export default function OurPartners() {
                     <motion.div
                         initial={{ opacity: 0, y: 40 }}
                         whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true, margin: "-50px" }}
+                        viewport={VIEWPORT_CONFIG}
                         transition={{ duration: 0.6, delay: 0.3, type: "spring", stiffness: 100 }}
-                        className="group relative bg-white p-8 rounded-[2rem] border border-green-200 hover:border-green-300 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_40px_-15px_rgba(149,191,71,0.2)] overflow-hidden flex flex-col items-start"
+                        className="h-full group relative bg-white p-6 sm:p-7 rounded-2xl sm:rounded-3xl border border-green-200 hover:border-green-300 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_40px_-15px_rgba(149,191,71,0.2)] overflow-hidden flex flex-col items-start"
                     >
 
                         <div className="absolute inset-0 bg-linear-to-br from-[#95BF47]/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-0"></div>
@@ -208,9 +199,9 @@ export default function OurPartners() {
                     <motion.div
                         initial={{ opacity: 0, y: 40 }}
                         whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true, margin: "-50px" }}
+                        viewport={VIEWPORT_CONFIG}
                         transition={{ duration: 0.6, delay: 0.4, type: "spring", stiffness: 100 }}
-                        className="group relative bg-white p-8 rounded-[2rem] border border-orange-200 hover:border-orange-300 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_40px_-15px_rgba(255,122,89,0.2)] overflow-hidden flex flex-col items-start"
+                        className="h-full group relative bg-white p-6 sm:p-7 rounded-2xl sm:rounded-3xl border border-orange-200 hover:border-orange-300 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_40px_-15px_rgba(255,122,89,0.2)] overflow-hidden flex flex-col items-start"
                     >
 
 
@@ -246,7 +237,7 @@ export default function OurPartners() {
 
 
                         <p className="text-gray-500 leading-relaxed font-light text-sm relative z-10 group-hover:text-gray-700 transition-colors">
-                            As a certified solutions partner, we leverage HubSpot's robust CRM to unify your marketing, sales, and service data.
+                            As a certified solutions partner, we leverage HubSpot&apos;s robust CRM to unify your marketing, sales, and service data.
                         </p>
 
 

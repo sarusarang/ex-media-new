@@ -5,6 +5,7 @@ import { motion, useInView } from "framer-motion";
 import Aurora from "@/components/Aurora";
 import JobList from "@/components/careers/JobList";
 import ApplicationModal from "@/components/careers/ApplicationModal";
+import { TextReveal, VIEWPORT_CONFIG } from "@/components/common/MotionPrimitives";
 import {
     Briefcase,
     ArrowRight,
@@ -160,45 +161,49 @@ export default function CareersPage() {
             {/* ══════════════════════════════════
                 SECTION 01 — WHY EXMEDIA
             ══════════════════════════════════ */}
-            <section className="py-20 lg:py-28 bg-[#050505] border-t border-white/[0.05]">
-                <div className="max-w-[1440px] mx-auto px-6 sm:px-12 lg:px-20">
-                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            <section className="py-14 sm:py-20 lg:py-24 bg-[#050505] border-t border-white/[0.05]">
+                <div className="container mx-auto px-4 sm:px-6 md:px-12">
+                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-16 items-center">
                         {/* Heading Side */}
                         <motion.div
                             initial="hidden"
                             whileInView="visible"
-                            viewport={{ once: true, margin: "-80px" }}
+                            viewport={VIEWPORT_CONFIG}
                             variants={fadeInUp}
                             custom={0}
-                            className="lg:col-span-6 space-y-6"
+                            className="lg:col-span-6 space-y-5 sm:space-y-6"
                         >
                             <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.03] border border-white/10 text-xs font-mono font-bold tracking-widest text-[#ff5555] uppercase">
                                 <TrendingUp className="w-3.5 h-3.5 text-[#D32F2F]" /> Why exmedia / Section 01
                             </span>
-                            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif text-white leading-[1.1] tracking-tight">
+                            <TextReveal as="h2" className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif text-white leading-[1.1] tracking-tight">
                                 A team driven by creativity, <br />
                                 <span className="italic text-gray-400">not conformity.</span>
-                            </h2>
+                            </TextReveal>
                         </motion.div>
 
                         {/* Description & Features Side */}
                         <motion.div
                             initial="hidden"
                             whileInView="visible"
-                            viewport={{ once: true, margin: "-80px" }}
+                            viewport={VIEWPORT_CONFIG}
                             variants={fadeInUp}
                             custom={1}
-                            className="lg:col-span-6 space-y-8"
+                            className="lg:col-span-6 space-y-5 sm:space-y-7"
                         >
-                            <p className="text-gray-300 text-base md:text-lg leading-relaxed font-light">
-                                For nearly two decades, Exmedia has grown by hiring people who think differently. We&apos;re a branding and advertising studio that blends human creativity with AI-powered tools — and we&apos;re looking for people who want to grow at the intersection of both.
-                            </p>
-                            <p className="text-gray-400 text-base md:text-lg leading-relaxed font-light">
-                                Here, you won&apos;t be another cog in a content mill. You&apos;ll work directly on real client brands, real campaigns, and real strategy — with the freedom to bring your own voice to the work.
-                            </p>
+                            <TextReveal delay={0.1}>
+                                <p className="text-gray-300 text-sm sm:text-base md:text-lg leading-relaxed font-light">
+                                    For nearly two decades, Exmedia has grown by hiring people who think differently. We&apos;re a branding and advertising studio that blends human creativity with AI-powered tools — and we&apos;re looking for people who want to grow at the intersection of both.
+                                </p>
+                            </TextReveal>
+                            <TextReveal delay={0.18}>
+                                <p className="text-gray-400 text-sm sm:text-base md:text-lg leading-relaxed font-light">
+                                    Here, you won&apos;t be another cog in a content mill. You&apos;ll work directly on real client brands, real campaigns, and real strategy — with the freedom to bring your own voice to the work.
+                                </p>
+                            </TextReveal>
 
                             {/* Key Highlights Grid */}
-                            <div className="grid grid-cols-2 gap-3 pt-4">
+                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
                                 {[
                                     { icon: Sparkles, label: "Creative Freedom" },
                                     { icon: Users, label: "Real Client Impact" },
@@ -209,10 +214,10 @@ export default function CareersPage() {
                                         key={i}
                                         initial="hidden"
                                         whileInView="visible"
-                                        viewport={{ once: true }}
+                                        viewport={VIEWPORT_CONFIG}
                                         variants={fadeInUp}
-                                        custom={i * 0.8}
-                                        className="flex items-center gap-3 p-4 rounded-2xl bg-white/[0.02] border border-white/[0.06] hover:border-white/[0.18] hover:bg-white/[0.04] transition-all duration-300"
+                                        custom={i * 0.6}
+                                        className="flex items-center gap-3 p-3.5 sm:p-4 rounded-xl sm:rounded-2xl bg-white/[0.02] border border-white/[0.06] hover:border-white/[0.18] hover:bg-white/[0.04] transition-all duration-300"
                                     >
                                         <pill.icon className="w-4 h-4 text-[#D32F2F] shrink-0" />
                                         <span className="text-xs sm:text-sm font-semibold text-gray-200">{pill.label}</span>
@@ -227,30 +232,32 @@ export default function CareersPage() {
             {/* ══════════════════════════════════
                 SECTION 02 — LIFE AT EXMEDIA
             ══════════════════════════════════ */}
-            <section className="py-20 lg:py-28 bg-[#0b0b0b] border-t border-b border-white/[0.05]">
-                <div className="max-w-[1440px] mx-auto px-6 sm:px-12 lg:px-20">
+            <section className="py-14 sm:py-20 lg:py-24 bg-[#0b0b0b] border-t border-b border-white/[0.05]">
+                <div className="container mx-auto px-4 sm:px-6 md:px-12">
                     {/* Header */}
                     <motion.div
                         initial="hidden"
                         whileInView="visible"
-                        viewport={{ once: true, margin: "-60px" }}
+                        viewport={VIEWPORT_CONFIG}
                         variants={fadeInUp}
                         custom={0}
-                        className="text-center max-w-3xl mx-auto mb-16 space-y-4"
+                        className="text-center max-w-3xl mx-auto mb-10 sm:mb-14 space-y-3 sm:space-y-4"
                     >
                         <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.03] border border-white/10 text-xs font-mono font-bold tracking-widest text-gray-400 uppercase">
                             <Compass className="w-3.5 h-3.5 text-[#D32F2F]" /> Culture / Section 02
                         </span>
-                        <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif text-white font-bold tracking-tight">
+                        <TextReveal as="h2" className="text-3xl sm:text-4xl md:text-5xl font-serif text-white font-bold tracking-tight">
                             Life at Exmedia
-                        </h2>
-                        <p className="text-gray-400 text-sm sm:text-base">
-                            The core principles that power our work culture every day.
-                        </p>
+                        </TextReveal>
+                        <TextReveal delay={0.1}>
+                            <p className="text-gray-400 text-sm sm:text-base">
+                                The core principles that power our work culture every day.
+                            </p>
+                        </TextReveal>
                     </motion.div>
 
                     {/* Culture Cards Grid */}
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6 auto-rows-fr">
                         {[
                             {
                                 num: "01",
@@ -273,11 +280,11 @@ export default function CareersPage() {
                         ].map((card, idx) => (
                             <motion.div
                                 key={idx}
-                                initial={{ opacity: 0, y: 30 }}
+                                initial={{ opacity: 0, y: 24 }}
                                 whileInView={{ opacity: 1, y: 0 }}
-                                viewport={{ once: true, margin: "-50px" }}
-                                transition={{ duration: 0.6, delay: idx * 0.12 }}
-                                className="group p-8 sm:p-10 rounded-3xl bg-white/[0.02] border border-white/[0.06] hover:border-white/[0.2] hover:bg-white/[0.04] transition-all duration-300 flex flex-col justify-between"
+                                viewport={VIEWPORT_CONFIG}
+                                transition={{ duration: 0.6, delay: idx * 0.1 }}
+                                className="h-full group p-6 sm:p-8 rounded-2xl sm:rounded-3xl bg-white/[0.02] border border-white/[0.06] hover:border-white/[0.2] hover:bg-white/[0.04] transition-all duration-300 flex flex-col justify-between"
                             >
                                 <div>
                                     <div className="flex items-center justify-between mb-8">
@@ -304,26 +311,28 @@ export default function CareersPage() {
             {/* ══════════════════════════════════
                 SECTION 03 — OPEN POSITIONS
             ══════════════════════════════════ */}
-            <section id="openings" className="py-20 lg:py-28 bg-[#050505]">
-                <div className="max-w-[1440px] mx-auto px-6 sm:px-12 lg:px-20">
+            <section id="openings" className="py-14 sm:py-20 lg:py-24 bg-[#050505]">
+                <div className="container mx-auto px-4 sm:px-6 md:px-12">
                     {/* Header */}
                     <motion.div
                         initial="hidden"
                         whileInView="visible"
-                        viewport={{ once: true, margin: "-60px" }}
+                        viewport={VIEWPORT_CONFIG}
                         variants={fadeInUp}
                         custom={0}
-                        className="text-center max-w-3xl mx-auto mb-16 space-y-4"
+                        className="text-center max-w-3xl mx-auto mb-10 sm:mb-14 space-y-3 sm:space-y-4"
                     >
                         <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.03] border border-white/10 text-xs font-mono font-bold tracking-widest text-[#ff5555] uppercase">
                             <Briefcase className="w-3.5 h-3.5 text-[#D32F2F]" /> Open Positions / Section 03
                         </span>
-                        <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif text-white font-bold tracking-tight">
+                        <TextReveal as="h2" className="text-3xl sm:text-4xl md:text-5xl font-serif text-white font-bold tracking-tight">
                             Current Openings
-                        </h2>
-                        <p className="text-gray-400 text-sm sm:text-base">
-                            Explore available roles or submit your application to join our growing studio.
-                        </p>
+                        </TextReveal>
+                        <TextReveal delay={0.1}>
+                            <p className="text-gray-400 text-sm sm:text-base">
+                                Explore available roles or submit your application to join our growing studio.
+                            </p>
+                        </TextReveal>
                     </motion.div>
 
                     {/* Reusable Job Listing Component */}
@@ -334,28 +343,30 @@ export default function CareersPage() {
             {/* ══════════════════════════════════
                 SECTION 05 — CTA
             ══════════════════════════════════ */}
-            <section className="py-20 lg:py-28 bg-[#090909] border-t border-white/[0.05] relative overflow-hidden">
+            <section className="py-14 sm:py-20 lg:py-24 bg-[#090909] border-t border-white/[0.05] relative overflow-hidden">
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-[#D32F2F]/10 rounded-full blur-3xl pointer-events-none" />
 
                 <motion.div
                     initial="hidden"
                     whileInView="visible"
-                    viewport={{ once: true, margin: "-60px" }}
+                    viewport={VIEWPORT_CONFIG}
                     variants={fadeInUp}
                     custom={0}
-                    className="max-w-4xl mx-auto px-6 text-center relative z-10 space-y-8"
+                    className="max-w-4xl mx-auto px-4 sm:px-6 text-center relative z-10 space-y-6 sm:space-y-8"
                 >
                     <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.03] border border-white/10 text-xs font-mono font-bold tracking-widest text-gray-400 uppercase">
                         <Sparkles className="w-3.5 h-3.5 text-[#D32F2F]" /> CTA / Section 05
                     </span>
 
-                    <h2 className="text-3xl sm:text-5xl md:text-6xl font-serif font-bold text-white leading-tight">
+                    <TextReveal as="h2" className="text-3xl sm:text-5xl md:text-6xl font-serif font-bold text-white leading-tight">
                         Ready to build brands with us?
-                    </h2>
+                    </TextReveal>
 
-                    <p className="text-gray-400 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
-                        We&apos;re always looking for people who care about great work as much as we do. If that&apos;s you, let&apos;s talk.
-                    </p>
+                    <TextReveal delay={0.12} className="max-w-2xl mx-auto">
+                        <p className="text-gray-400 text-sm sm:text-base md:text-lg leading-relaxed">
+                            We&apos;re always looking for people who care about great work as much as we do. If that&apos;s you, let&apos;s talk.
+                        </p>
+                    </TextReveal>
 
                     <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
                         <button

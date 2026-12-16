@@ -26,7 +26,7 @@ export default function HeroSlider() {
                 playsInline
                 className="absolute inset-0 w-full h-full object-cover"
             >
-                <source src="/Award Winning Production Company - Ridder Films Commercial Ad.mp4" type="video/mp4" />
+                <source src="/home/hero/Award Winning Production Company - Ridder Films Commercial Ad.mp4" type="video/mp4" />
                 Your browser does not support the video tag.
             </video>
 
@@ -37,41 +37,44 @@ export default function HeroSlider() {
 
 
             {/* Content Container */}
-            <div className="relative z-20 container mx-auto px-6 lg:px-12 h-full flex flex-col justify-center pt-24 text-white">
+            <div className="relative z-20 container mx-auto px-4 sm:px-6 lg:px-12 h-full flex flex-col justify-center pt-20 sm:pt-24 text-white">
 
 
                 <div className="max-w-3xl">
 
 
-                    <motion.div
-                        initial={{ opacity: 0, x: -50 }}
-                        animate={{ opacity: 1, x: 0 }}
-                        transition={{ duration: 1, delay: 0.2, ease: "easeOut" }}
-                    >
-                        <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-[-0.04em] mb-4 leading-[1.05] drop-shadow-2xl font-serif italic">
+                    <div className="overflow-hidden mb-4">
+                        <motion.h1
+                            initial={{ opacity: 0, y: 48, filter: "blur(8px)" }}
+                            animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+                            transition={{ duration: 0.95, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
+                            className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-[-0.04em] leading-[1.06] drop-shadow-2xl font-serif italic"
+                        >
                             Think Beyond <br />
                             <span className="text-transparent bg-clip-text bg-linear-to-b from-white to-white/60 drop-shadow-none">
                                 Your Ads
                             </span>
-                        </h1>
-                    </motion.div>
+                        </motion.h1>
+                    </div>
 
 
-                    <motion.p
-                        initial={{ opacity: 0, x: -50 }}
-                        animate={{ opacity: 1, x: 0 }}
-                        transition={{ duration: 1, delay: 0.4, ease: "easeOut" }}
-                        className="text-lg md:text-xl lg:text-xl text-gray-300 mb-10 leading-relaxed font-light max-w-2xl drop-shadow-md font-serif italic"
-                    >
-                        We are driving brand success through innovation, creativity, and strategic excellence.
-                    </motion.p>
+                    <div className="overflow-hidden mb-8 sm:mb-10">
+                        <motion.p
+                            initial={{ opacity: 0, y: 28, filter: "blur(6px)" }}
+                            animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+                            transition={{ duration: 0.9, delay: 0.35, ease: [0.22, 1, 0.36, 1] }}
+                            className="text-base sm:text-lg md:text-xl text-gray-300 leading-relaxed font-light max-w-2xl drop-shadow-md font-serif italic"
+                        >
+                            We are driving brand success through innovation, creativity, and strategic excellence.
+                        </motion.p>
+                    </div>
 
 
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.8, delay: 0.8, ease: "easeOut" }}
-                        className="flex flex-col sm:flex-row gap-4"
+                        transition={{ duration: 0.8, delay: 0.6, ease: [0.22, 1, 0.36, 1] }}
+                        className="flex flex-col sm:flex-row gap-3.5 sm:gap-4"
                     >
 
                         <Link href="/deliverables" className="w-full sm:w-auto">
