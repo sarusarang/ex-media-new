@@ -186,21 +186,21 @@ export const servicesData: Record<string, CategoryData> = {
                 title: "Creative Briefing & Conceptualization",
                 desc: "The process begins by distilling the client’s goals into a Creative Brief. Our design team brainstorms core concepts, exploring various visual metaphors and \"big ideas.\" We define the creative direction—mood, tone, and messaging—to ensure the design aligns perfectly with the brand’s strategy.",
                 details: "Creative Direction | Brainstorming & Metaphors | Mood & Tone Boards",
-                image: "https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?q=80&w=1000&auto=format&fit=crop"
+                image: "/services/experience/process/1000-667-01.jpg.jpeg"
             },
             {
                 step: "02",
                 title: "Wireframing & Sketching",
                 desc: "Before moving to digital software, we focus on structure. For branding, this means hand-sketched logo iterations; for digital layouts, it involves low-fidelity wireframes. This stage allows us to experiment with composition, hierarchy, and balance without getting distracted by colors or textures.",
                 details: "Logo Iterations | Low-fidelity Layouts | Composition & Balance",
-                image: "https://images.unsplash.com/photo-1547082299-de196ea013d6?q=80&w=1000&auto=format&fit=crop"
+                image: "/services/experience/process/1000-667-02.jpg.jpeg"
             },
             {
                 step: "03",
                 title: "Design Development",
                 desc: "Once a direction is approved, our designers bring the sketches to life using industry-leading tools. We apply Color Theory, Typography, and Grid Systems to create high-fidelity drafts. Whether it’s a 3D architectural walkthrough or a social media campaign, this is where the \"visual magic\" happens.",
                 details: "Color Theory & Grids | High-fidelity Drafting | Visual Polish",
-                image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop"
+                image: "/services/experience/process/1000-667-03.jpg.jpeg"
             },
             {
                 step: "04",
