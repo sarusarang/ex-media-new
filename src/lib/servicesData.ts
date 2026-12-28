@@ -270,35 +270,35 @@ export const servicesData: Record<string, CategoryData> = {
                 title: "Pre-Production & Concept Styling",
                 desc: "Before the first flash fires, we define the visual mood. This involves creating a \"Shot List\" and selecting props, backgrounds, and lighting styles. Whether it's a \"clean clinical\" look for e-commerce or a \"warm lifestyle\" setting for social media, we align every detail with your brand's strategic identity.",
                 details: "Shot List Creation | Prop Selection | Lighting Style Definition",
-                image: "https://images.unsplash.com/photo-1542744094-3a31f272c490?q=80&w=1000&auto=format&fit=crop"
+                image: "/services/photos&videos/process/pstr 4-01.jpg.jpeg"
             },
             {
                 step: "02",
                 title: "Set Construction & Lighting Design",
                 desc: "Our studio team builds the environment. We use advanced 3-point lighting to highlight product textures, eliminate unwanted reflections, and create depth. For videography, we set up motorized sliders or gimbals to ensure smooth, cinematic movement that adds a high-end feel to the footage.",
                 details: "3-Point Lighting Setup | Gimbal & Slider Rigs | Texture Highlighting",
-                image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?q=80&w=1000&auto=format&fit=crop"
+                image: "/services/photos&videos/process/pstr 4-02.jpg.jpeg"
             },
             {
                 step: "03",
                 title: "The Production Phase",
                 desc: "This is where the vision comes to life. Our photographers and cinematographers capture high-resolution 4K RAW files. We focus on multiple angles—hero shots, macro-details (close-ups), and functional use cases. For videos, we capture \"hooks\" and \"transitions\" specifically designed for fast-paced digital platforms.",
                 details: "4K RAW Capture | Multi-Angle Hero Shots | Digital-Platform Hooks",
-                image: "https://images.unsplash.com/photo-1452697620382-f6543ead73b5?q=80&w=1000&auto=format&fit=crop"
+                image: "/services/photos&videos/process/pstr 4-03.jpg.jpeg"
             },
             {
                 step: "04",
                 title: "Post-Production & Digital Retouching",
                 desc: "Raw files are transformed into polished assets. Our editors perform color grading, skin/surface retouching, and background removal. For video, we sync the visuals with trending audio or professional voiceovers, adding motion graphics and text overlays to reinforce your key selling points.",
                 details: "Color Grading | Background Removal | Motion Graphics Overlays",
-                image: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?q=80&w=1000&auto=format&fit=crop"
+                image: "/services/photos&videos/process/pstr 4-04.jpg.jpeg"
             },
             {
                 step: "05",
                 title: "Final Review & Format Optimization",
                 desc: "We conduct a final quality check to ensure color accuracy across all screens. The assets are then rendered into optimized formats: high-res TIFFs/JPEGs for print, and lightweight MP4s/WebPs for web and social media, ensuring your brand looks perfect wherever it appears.",
                 details: "Color Accuracy QC | TIFF/JPEG Print Export | MP4/WebP Digital Handoff",
-                image: "https://images.unsplash.com/photo-1553877522-43269d4ea984?q=80&w=1000&auto=format&fit=crop"
+                image: "/services/photos&videos/process/pstr 4-05.jpg.jpeg"
             }
         ]
     },
