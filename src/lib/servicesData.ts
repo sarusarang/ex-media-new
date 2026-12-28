@@ -229,7 +229,9 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "Attend Premium product photography and cinematic videography that showcase quality, highlight unique features, enhance brand appeal, and increase customer engagement across e-commerce, advertising, and digital platforms.",
                 chooseUs: ["Commercial Product Photography", "Product Promotional Videography", "E-commerce & Catalogue Shoots", "Lifestyle & Brand Visual Production"],
                 deliverables: ["High-Resolution Product Images", "Product Promotional & Commercial Videos", "E-commerce Catalogue Visuals", "Professionally Edited Photo & Video Assets"],
-                image: "https://images.unsplash.com/photo-1452697620382-f6543ead73b5?q=80&w=1200&auto=format&fit=crop"
+                image: "/services/photos&videos/cards/Untitled-6-01.jpg.jpeg",
+                speImg: "/services/photos&videos/specialisations/1920x1080 pstr 2-01.jpg.jpeg",
+                speAspect: "video"
             },
             {
                 name: "E-Commerce & Catalog Photography",
@@ -237,7 +239,9 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "We delivers professional e-commerce and catalog photography that presents products with clarity, consistency, and visual appeal, enhancing customer confidence, increasing conversions, and strengthening your online brand presence",
                 chooseUs: ["E-Commerce Product Photography ", "Catalog & Lookbook Photography", "White Background & Packshot Imaging", "Product Image Optimization"],
                 deliverables: ["High-Resolution Product Image Library", "E-Commerce Ready Product Photos", "Catalog & Lookbook Photography Package", "Optimized Images for Online Marketplaces"],
-                image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=1200&auto=format&fit=crop"
+                image: "/services/photos&videos/cards/Untitled-6-02.jpg.jpeg",
+                speImg: "/services/photos&videos/specialisations/1920x1080 pstr 2-02.jpg.jpeg",
+                speAspect: "video"
             },
             {
                 name: "Lifestyle & Contextual Imagery",
@@ -245,7 +249,9 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "Creates compelling lifestyle and contextual imagery that showcases products in real-world environments, strengthens emotional connections, enhances brand storytelling, and inspires customer engagement across marketing channels.",
                 chooseUs: ["Lifestyle Product Photography", "Brand Storytelling Visuals", "Environmental & Contextual Shoots", "Creative Concept & Art Direction"],
                 deliverables: ["Lifestyle Product Image Collection", "Brand Storytelling Photography", "Contextual Marketing Visuals", "Professionally Edited Creative Image Assets"],
-                image: "https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=1200&auto=format&fit=crop"
+                image: "/services/photos&videos/cards/Untitled-6-03.jpg.jpeg",
+                speImg: "/services/photos&videos/specialisations/1920x1080 pstr 2-03.jpg.jpeg",
+                speAspect: "video"
             },
             {
                 name: "Short-Form Video & Social Reels",
@@ -253,7 +259,9 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "Direct & create engaging short-form videos and social reels designed to capture attention, communicate brand stories, increase audience interaction, and drive visibility across modern digital and social platforms.",
                 chooseUs: ["Social Media Reel Production", "Creative Video Storytelling", "Trend-Based Content Creation", "Brand Engagement & Audience Growth"],
                 deliverables: ["Short-Form Promotional Videos", "Instagram Reels & Social Media Content", "Product & Brand Story Videos", "Edited Vertical Video Assets for Digital Platforms"],
-                image: "https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?q=80&w=1200&auto=format&fit=crop"
+                image: "/services/photos&videos/cards/Untitled-6-04.jpg.jpeg",
+                speImg: "/services/photos&videos/specialisations/1920x1080 pstr 2-04.jpg.jpeg",
+                speAspect: "video"
             }
         ],
         process: [
@@ -354,35 +362,35 @@ export const servicesData: Record<string, CategoryData> = {
                 title: "Discover & Strategize",
                 desc: "Understand the business, analyze competitors, identify the target audience, and develop a customized digital marketing strategy with clear goals and KPIs.",
                 details: "Brand & business analysis | Competitor research | Audience identification | Marketing strategy & planning",
-                image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1000&auto=format&fit=crop"
+                image: "/services/digtal/process/poster 5-01.jpg.jpeg"
             },
             {
                 step: "02",
                 title: "Create & Plan",
                 desc: "Develop engaging content and creative assets aligned with the brand identity and monthly campaign objectives.",
                 details: "Content calendar | Graphic design & videos | Copywriting | Creative campaign planning",
-                image: "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?q=80&w=1000&auto=format&fit=crop"
+                image: "/services/digtal/process/poster 5-02.jpg.jpeg"
             },
             {
                 step: "03",
                 title: "Execute & Promote",
                 desc: "Publish content across digital platforms and launch targeted advertising campaigns to maximize reach, engagement, and lead generation.",
                 details: "Social media management | Meta & Google Ads | Community engagement | Campaign execution",
-                image: "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?q=80&w=1000&auto=format&fit=crop"
+                image: "/services/digtal/process/poster 5-03.jpg.jpeg"
             },
             {
                 step: "04",
                 title: "Optimize & Convert",
                 desc: "Enhance website visibility, improve customer journeys, and automate lead management to increase conversions.",
                 details: "SEO optimization | Landing page improvements | WhatsApp & CRM automation | Lead nurturing",
-                image: "https://images.unsplash.com/photo-1562577309-4932fdd64cd1?q=80&w=1000&auto=format&fit=crop"
+                image: "/services/digtal/process/poster 5-04.jpg.jpeg"
             },
             {
                 step: "05",
                 title: "Measure & Scale",
                 desc: "Monitor campaign performance, analyze key metrics, and continuously optimize strategies to achieve sustainable business growth.",
                 details: "Performance analytics | ROI reporting | Campaign optimization | Growth scaling",
-                image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000&auto=format&fit=crop"
+                image: "/services/digtal/process/poster 5-05.jpg.jpeg"
             }
         ]
     }
