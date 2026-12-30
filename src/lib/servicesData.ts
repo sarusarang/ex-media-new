@@ -313,7 +313,9 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "Manages strategic social media presence through compelling content, audience engagement, performance optimization, and data-driven campaigns that increase brand awareness, customer loyalty, and measurable business growth.",
                 chooseUs: ["Social Media Strategy & Planning", "Content Creation & Publishing", "Community Engagement & Brand Management", "Performance Analytics & Campaign Optimization"],
                 deliverables: ["Monthly Content Calendar", "Creative Social Media Posts & Reels", "Community Management & Response Strategy", "Performance Reports & Growth Insights"],
-                image: "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?q=80&w=1200&auto=format&fit=crop"
+                image: "/services/digtal/cards/pstr 5-01.jpg.jpeg",
+                speImg: "/services/digtal/specialisations/EX MEDIA PSTR 5-01.jpg.jpeg",
+                speAspect: "video"
             },
             {
                 name: "Performance Marketing",
@@ -321,7 +323,9 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "Delivers data-driven performance marketing campaigns that maximize conversions, optimize advertising spend, generate qualified leads, and achieve measurable business growth through continuous analysis and strategic optimization.",
                 chooseUs: ["Paid Search & Social Advertising", "Lead Generation Campaigns", "Conversion Rate Optimization (CRO)", "Campaign Performance Analytics"],
                 deliverables: ["Multi-Platform Advertising Campaigns", "Lead Generation & Conversion Strategy", "Campaign Performance Dashboard", "ROI Analysis & Optimization Reports"],
-                image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop"
+                image: "/services/digtal/cards/pstr 5-02.jpg.jpeg",
+                speImg: "/services/digtal/specialisations/EX MEDIA PSTR 5-02.jpg.jpeg",
+                speAspect: "video"
             },
             {
                 name: "Content Marketing",
@@ -329,7 +333,9 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "Exmedia creates strategic content that educates, engages, and converts audiences through compelling storytelling, valuable insights, and consistent brand communication across digital platforms to drive sustainable business growth.",
                 chooseUs: ["Content Strategy & Planning", "Copywriting & Brand Storytelling", "Blog, Article & Website Content", "Multi-Platform Content Distribution"],
                 deliverables: ["Content Marketing Strategy", "SEO-Optimized Website & Blog Content", "Social Media Content Calendar", "Content Performance & Engagement Reports"],
-                image: "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1200&auto=format&fit=crop"
+                image: "/services/digtal/cards/pstr 5-03.jpg.jpeg",
+                speImg: "/services/digtal/specialisations/EX MEDIA PSTR 5-03.jpg.jpeg",
+                speAspect: "video"
             },
             {
                 name: "Marketing Automation",
@@ -337,7 +343,9 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "Streamlines marketing operations through intelligent automation, personalized customer journeys, lead nurturing, and workflow optimization, improving engagement, boosting conversions, and increasing operational efficiency across digital channels.",
                 chooseUs: ["Marketing Workflow Automation", "Lead Nurturing & Customer Journeys", "Email & WhatsApp Automation", "CRM Integration & Campaign Management"],
                 deliverables: ["Automated Marketing Workflows", "Lead Nurturing Campaigns", "Email & WhatsApp Automation Setup", "CRM Integration & Performance Dashboard"],
-                image: "https://images.unsplash.com/photo-1557200134-90327ee9fafa?q=80&w=1200&auto=format&fit=crop"
+                image: "/services/digtal/cards/pstr 5-04.jpg.jpeg",
+                speImg: "/services/digtal/specialisations/EX MEDIA PSTR 5-04.jpg.jpeg",
+                speAspect: "video"
             },
             {
                 name: "Search Engine Optimisation",
@@ -345,7 +353,9 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "Improves your search engine visibility through strategic SEO, technical optimization, quality content, and performance analysis, driving organic traffic, qualified leads, and sustainable long-term business growth.",
                 chooseUs: ["Technical SEO Optimization", "On-Page & Off-Page SEO", "Keyword Research & Content Strategy", "SEO Performance Monitoring"],
                 deliverables: ["Comprehensive SEO Audit Report", "Keyword & Competitor Analysis", "On-Page & Technical SEO Implementation", "Monthly SEO Performance & Ranking Reports"],
-                image: "https://images.unsplash.com/photo-1562577309-4932fdd64cd1?q=80&w=1200&auto=format&fit=crop"
+                image: "/services/digtal/cards/pstr 5-05.jpg.jpeg",
+                speImg: "/services/digtal/specialisations/EX MEDIA PSTR 5-05.jpg.jpeg",
+                speAspect: "video"
             },
             {
                 name: "Analytics",
@@ -353,7 +363,9 @@ export const servicesData: Record<string, CategoryData> = {
                 desc: "Transforms marketing data into actionable insights through advanced analytics, performance tracking, audience behavior analysis, and campaign optimization, enabling informed decisions that maximize growth and return on investment.",
                 chooseUs: ["Social Media Performance Analytics", "Marketing Campaign Measurement", "Audience & Customer Behavior Analysis", "ROI Tracking & Data Visualization"],
                 deliverables: ["Social Media Analytics Dashboard", "Marketing Performance Reports", "Audience Insights & Engagement Analysis", "Campaign Optimization & ROI Recommendations"],
-                image: "https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=1200&auto=format&fit=crop"
+                image: "/services/digtal/cards/pstr 5-06.jpg.jpeg",
+                speImg: "/services/digtal/specialisations/EX MEDIA PSTR 5-06.jpg.jpeg",
+                speAspect: "video"
             }
         ],
         process: [
