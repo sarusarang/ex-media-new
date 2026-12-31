@@ -207,14 +207,14 @@ export const servicesData: Record<string, CategoryData> = {
                 title: "Internal Review & Client Feedback",
                 desc: "No design leaves exmedia without passing a strict internal quality audit. We then present the work to the client for feedback. We utilize a collaborative revision loop, refining the details—such as font weights or image placements—to ensure the final output exceeds expectations.",
                 details: "Quality Audit Check | Collaborative Revision Loop | Client Presentation",
-                image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1000&auto=format&fit=crop"
+                image: "/services/experience/process/1000x667-01.jpg.jpeg"
             },
             {
                 step: "05",
                 title: "Final Production & Asset Delivery",
                 desc: "The final step is technical optimization. We prepare the designs for their specific destinations—high-resolution CMYK files for print (brochures/packaging) and optimized RGB assets for digital platforms (social media/web). We provide a complete \"Asset Pack\" ready for immediate deployment.",
                 details: "Technical Optimization | CMYK Print Preparation | RGB Digital Handoff",
-                image: "https://images.unsplash.com/photo-1553877522-43269d4ea984?q=80&w=1000&auto=format&fit=crop"
+                image: "/services/experience/process/1000x667-02.jpg.jpeg"
             }
         ]
     },

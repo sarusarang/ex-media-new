@@ -82,12 +82,12 @@ const faqs = [
 
 
 const galleryItems = [
-    { title: "Design Studio", category: "UX/UI Research", image: "https://images.unsplash.com/photo-1531403009284-440f080d1e12?q=80&w=800&auto=format&fit=crop" },
-    { title: "Production House", category: "4K Color Grading", image: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=800&auto=format&fit=crop" },
-    { title: "Collaboration Lab", category: "Asset Packaging", image: "https://images.unsplash.com/photo-1556761175-4b46a572b786?q=80&w=800&auto=format&fit=crop" },
-    { title: "Branding Deck", category: "Identity Systems", image: "https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=800&auto=format&fit=crop" },
-    { title: "Visual Laboratory", category: "VFX & Assets", image: "https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?q=80&w=800&auto=format&fit=crop" },
-    { title: "Deploy Center", category: "Next.js & Performance", image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop" }
+    { title: "Design Studio", category: "UX/UI & Identity", image: "/about/621x637.jpg.jpeg" },
+    { title: "Production House", category: "Studio & Filming", image: "/about/309x337.jpg.jpeg" },
+    { title: "Branding Deck", category: "Identity Systems", image: "/about/309x337 pstr.jpg.jpeg" },
+    { title: "Collaboration Lab", category: "Creative Studio", image: "/about/309x637.jpg.jpeg" },
+    { title: "Visual Laboratory", category: "VFX & Color Grading", image: "/about/629x337-01.jpg.jpeg" },
+    { title: "Deploy Center", category: "Media & Publishing", image: "/about/629x337.jpg.jpeg" }
 ];
 
 
@@ -374,34 +374,58 @@ export default function AboutPage() {
                     </div>
 
                     {/* === Asymmetric Gallery Grid === */}
-                    <div className="flex flex-col gap-4">
-                        {/* Row 1: big left + 2 small right */}
-                        <div className="grid grid-cols-1 md:grid-cols-[2fr_1fr_1fr] gap-4">
-                            {/* Big featured item */}
-                            <FadeUp delay={0}>
-                                <GalleryCard item={galleryItems[0]} onOpen={setSelectedItem} tall />
+                    <div className="flex flex-col gap-3 sm:gap-4">
+                        {/* Row 1: mobile/tablet stacks big card above 2-col [2 small | 1 tall]; desktop aligns [2fr | 1fr | 1fr] */}
+                        <div className="grid grid-cols-2 lg:grid-cols-[2fr_1fr_1fr] gap-3 sm:gap-4 lg:items-stretch">
+                            {/* Big featured item (621x637) */}
+                            <FadeUp delay={0} className="col-span-2 lg:col-span-1 lg:h-full">
+                                <GalleryCard
+                                    item={galleryItems[0]}
+                                    onOpen={setSelectedItem}
+                                    aspectClass="aspect-[621/637] sm:aspect-[16/11] lg:aspect-auto lg:h-full"
+                                />
                             </FadeUp>
-                            {/* Two small stacked */}
-                            <div className="grid grid-rows-2 gap-4">
+                            {/* Two small stacked (309x337) */}
+                            <div className="grid grid-rows-2 gap-3 sm:gap-4">
                                 <FadeUp delay={0.1}>
-                                    <GalleryCard item={galleryItems[1]} onOpen={setSelectedItem} />
+                                    <GalleryCard
+                                        item={galleryItems[1]}
+                                        onOpen={setSelectedItem}
+                                        aspectClass="aspect-[309/337]"
+                                    />
                                 </FadeUp>
                                 <FadeUp delay={0.18}>
-                                    <GalleryCard item={galleryItems[2]} onOpen={setSelectedItem} />
+                                    <GalleryCard
+                                        item={galleryItems[2]}
+                                        onOpen={setSelectedItem}
+                                        aspectClass="aspect-[309/337]"
+                                    />
                                 </FadeUp>
                             </div>
-                            {/* One tall right */}
-                            <FadeUp delay={0.14}>
-                                <GalleryCard item={galleryItems[3]} onOpen={setSelectedItem} tall />
+                            {/* One tall right (309x637) */}
+                            <FadeUp delay={0.14} className="h-full">
+                                <GalleryCard
+                                    item={galleryItems[3]}
+                                    onOpen={setSelectedItem}
+                                    aspectClass="h-full min-h-[260px]"
+                                />
                             </FadeUp>
                         </div>
-                        {/* Row 2: 2 wide side by side */}
-                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        {/* Row 2: 2 wide side by side (629x337) */}
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
                             <FadeUp delay={0.2}>
-                                <GalleryCard item={galleryItems[4]} onOpen={setSelectedItem} />
+                                <GalleryCard
+                                    item={galleryItems[4]}
+                                    onOpen={setSelectedItem}
+                                    aspectClass="aspect-[629/337]"
+                                />
                             </FadeUp>
                             <FadeUp delay={0.26}>
-                                <GalleryCard item={galleryItems[5]} onOpen={setSelectedItem} />
+                                <GalleryCard
+                                    item={galleryItems[5]}
+                                    onOpen={setSelectedItem}
+                                    aspectClass="aspect-[629/337]"
+                                />
                             </FadeUp>
                         </div>
                     </div>
@@ -435,27 +459,27 @@ export default function AboutPage() {
                             animate={{ opacity: 1, scale: 1, y: 0 }}
                             exit={{ opacity: 0, scale: 0.9, y: 24 }}
                             transition={{ duration: 0.38, ease: [0.23, 1, 0.32, 1] }}
-                            className="relative z-10 w-full max-w-3xl max-h-[90vh] rounded-3xl overflow-hidden shadow-2xl bg-[#0D0D0D] border border-white/10"
+                            className="relative z-10 w-full max-w-3xl max-h-[90vh] rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl bg-[#0D0D0D] border border-white/10"
                             onClick={(e) => e.stopPropagation()}
                         >
                             {/* Image */}
-                            <div className="relative w-full aspect-video overflow-hidden">
+                            <div className="relative w-full max-h-[65vh] sm:max-h-[70vh] flex items-center justify-center bg-black overflow-hidden">
                                 <img
                                     src={selectedItem.image}
                                     alt={selectedItem.title}
-                                    className="w-full h-full object-cover"
+                                    className="w-full max-h-[65vh] sm:max-h-[70vh] object-contain"
                                 />
-                                <div className="absolute inset-0 bg-gradient-to-t from-[#0D0D0D] via-transparent to-transparent" />
+                                <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#0D0D0D] to-transparent" />
                             </div>
                             {/* Info bar */}
-                            <div className="p-6 flex justify-between items-center gap-4">
+                            <div className="p-4 sm:p-6 flex justify-between items-center gap-4">
                                 <div className="space-y-1">
                                     <p className="text-[10px] font-mono text-[#D32F2F] tracking-widest uppercase font-bold">{selectedItem.category}</p>
-                                    <h3 className="text-2xl font-serif text-white">{selectedItem.title}</h3>
+                                    <h3 className="text-lg sm:text-2xl font-serif text-white">{selectedItem.title}</h3>
                                 </div>
                                 <button
                                     onClick={() => setSelectedItem(null)}
-                                    className="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 border border-white/15 text-white hover:bg-white hover:text-black transition-all duration-200 shrink-0"
+                                    className="w-9 h-9 sm:w-10 sm:h-10 flex items-center justify-center rounded-full bg-white/10 border border-white/15 text-white hover:bg-white hover:text-black transition-all duration-200 shrink-0"
                                 >
                                     <X className="w-4 h-4" />
                                 </button>
@@ -584,37 +608,37 @@ export default function AboutPage() {
 
 /* ─── Gallery Card sub-component ──────────────────────────────────────── */
 function GalleryCard({
-    item, onOpen, tall = false
+    item, onOpen, aspectClass = "aspect-[309/337]"
 }: {
     item: { title: string; category: string; image: string };
     onOpen: (item: { title: string; category: string; image: string }) => void;
-    tall?: boolean;
+    aspectClass?: string;
 }) {
     return (
         <div
-            className={`group relative overflow-hidden rounded-2xl cursor-pointer w-full ${tall ? "h-[280px] sm:h-[440px] md:h-[580px]" : "h-[240px] sm:h-[280px]"
-                } shadow-sm border border-black/5`}
+            className={`group relative overflow-hidden rounded-xl sm:rounded-2xl cursor-pointer w-full ${aspectClass} shadow-sm border border-black/5 bg-[#0e0e0e]`}
             onClick={() => onOpen(item)}
         >
             <img
                 src={item.image}
                 alt={item.title}
+                loading="lazy"
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
             />
             {/* Gradient overlay */}
-            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent z-10" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent z-10" />
             {/* Category badge top-right */}
-            <span className="absolute top-4 right-4 z-20 text-[9px] font-mono font-bold tracking-widest uppercase text-white bg-black/40 backdrop-blur-md px-3 py-1.5 rounded-lg border border-white/10">
+            <span className="absolute top-2.5 right-2.5 sm:top-4 sm:right-4 z-20 max-w-[calc(100%-1.25rem)] truncate text-[7.5px] sm:text-[9px] font-mono font-bold tracking-wider sm:tracking-widest uppercase text-white bg-black/50 backdrop-blur-md px-2 py-1 sm:px-3 sm:py-1.5 rounded-md sm:rounded-lg border border-white/10">
                 {item.category}
             </span>
             {/* Bottom label */}
-            <div className="absolute bottom-0 left-0 right-0 p-5 z-20 flex justify-between items-end">
-                <div className="space-y-0.5">
-                    <p className="text-[9px] font-mono text-[#D32F2F] tracking-widest uppercase font-bold">Studio</p>
-                    <h3 className="text-lg sm:text-xl font-serif text-white leading-tight">{item.title}</h3>
+            <div className="absolute bottom-0 left-0 right-0 p-3 sm:p-5 z-20 flex justify-between items-end gap-2">
+                <div className="space-y-0.5 min-w-0">
+                    <p className="text-[8px] sm:text-[9px] font-mono text-[#D32F2F] tracking-widest uppercase font-bold">Studio</p>
+                    <h3 className="text-sm sm:text-lg lg:text-xl font-serif text-white leading-tight">{item.title}</h3>
                 </div>
-                <div className="w-9 h-9 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white group-hover:bg-white group-hover:text-black transition-all duration-300 shrink-0">
-                    <ArrowUpRight className="w-4 h-4" />
+                <div className="w-7 h-7 sm:w-9 sm:h-9 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white group-hover:bg-white group-hover:text-black transition-all duration-300 shrink-0">
+                    <ArrowUpRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                 </div>
             </div>
         </div>
